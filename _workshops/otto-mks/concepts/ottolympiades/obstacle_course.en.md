@@ -66,8 +66,10 @@ image="victory.png" %}
 
 {% include 3d-model.html model="OTTO_OBSTACLE_SCENE.glb" poster="poster.webp" fullscreen_modal=true %}
 
-## Other events  
+## Other events
 
-{% include card_collections.html  
-description="Test your robot on every kind of ground!"  
-type="ottolympiades" %}
+Test your robot on every kind of ground!
+
+- [⏱️ Chrono challenge](/workshops/otto-mks/concepts/ottolympiades/chrono_race/): your robot, a straight line, set the best time!
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/): two robots, one duel, only one left standing!
+- [💪 Tug of war](/workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/): two teams of 3 robots compete to pull their opponents over to their side!

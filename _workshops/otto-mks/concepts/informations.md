@@ -67,17 +67,17 @@ content="Batterie **rechargeable en USB-C** aux dimensions standards d'une **pil
 Par **groupe de 3**, vous devrez fabriquer votre propre **OTTO-MKS** grâce aux **tutoriels** et **ressources** de ce site !
 En fin d'année, lors de la **journée des projets**, un grand **tournoi** sera organisé pour tester vos robots à travers plusieurs épreuves !
 
-{%
-  include card_collections.html
-  title="Epreuves"
-  description="Testez votre robot sur tout les terrains !"
-  type="ottolympiades"
-%}
+Testez votre robot sur tous les terrains !
 
-Pour tenter de remporter ces épreuves, vous devrez faire preuve de **créativité** en modifiant vos robots comme vous le voudrez en suivant les règles énoncées ici :
+- [⏱️ Chrono challenge](/workshops/otto-mks/concepts/ottolympiades/chrono_race/) : votre robot, une ligne droite, faites le meilleur temps !
+- [🚧 Course d'obstacle](/workshops/otto-mks/concepts/ottolympiades/obstacle_course/) : traversez un parcours semé d'obstacles en un temps record !
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/) : deux robots, un duel, un seul reste debout !
+- [💪 Tir à la corde](/workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/) : deux équipes de 3 robots s'affrontent pour tirer les adversaires de leur côté !
 
-{% include message.html title="Bientôt !" message="Work in progress..Bientôt disponible !"
-status="is-warning" dismissable="false" icon="fas fa-exclamation-triangle" %}
+Pour tenter de remporter ces épreuves, vous devrez faire preuve de **créativité** en modifiant vos robots comme vous le voudrez, en suivant le [règlement complet des Ottolympiades](/workshops/otto-mks/concepts/ottolympiades/).
+
+{% include message.html title="Une idée d'épreuve ?" message="Vous avez d'autres idées d'épreuves pour vos OTTO-MKS ? Faites-le nous savoir !"
+status="is-success" dismissable="false" icon="fas fa-lightbulb" %}
 
 **Imaginez**, **testez**, **itèrez**, **programmez**, ajoutez **des bras**, **des capteurs**, **des lumières**...en bref appropriez vous le projet Otto-MKS !
 

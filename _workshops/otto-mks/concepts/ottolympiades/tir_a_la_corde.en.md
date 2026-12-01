@@ -69,8 +69,8 @@ Participants can compete **as many times as they like**, forming **teams of thre
 
 ## Other events
 
-{%
-  include card_collections.html
-  description="Test your robot on every kind of ground!"
-  type="ottolympiades"
-%}
+Test your robot on every kind of ground!
+
+- [⏱️ Chrono challenge](/workshops/otto-mks/concepts/ottolympiades/chrono_race/): your robot, a straight line, set the best time!
+- [🚧 Obstacle course](/workshops/otto-mks/concepts/ottolympiades/obstacle_course/): cross a course strewn with obstacles in record time!
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/): two robots, one duel, only one left standing!

@@ -72,8 +72,8 @@ image_2="victory.png" %}
 
 ## Other events
 
-{%
-  include card_collections.html
-  description="Test your robot on every kind of ground!"
-  type="ottolympiades"
-%}
+Test your robot on every kind of ground!
+
+- [🚧 Obstacle course](/workshops/otto-mks/concepts/ottolympiades/obstacle_course/): cross a course strewn with obstacles in record time!
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/): two robots, one duel, only one left standing!
+- [💪 Tug of war](/workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/): two teams of 3 robots compete to pull their opponents over to their side!

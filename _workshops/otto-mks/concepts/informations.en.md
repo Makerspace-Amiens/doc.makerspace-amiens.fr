@@ -68,17 +68,17 @@ content="A battery **rechargeable over USB-C** with the standard dimensions of a
 In **groups of 3**, you will build your own **OTTO-MKS** with the **tutorials** and **resources** of this site!
 At the end of the year, on **Projects Day**, a big **tournament** is held to test your robots in several events!
 
-{%
-  include card_collections.html
-  title="Events"
-  description="Test your robot on every kind of ground!"
-  type="ottolympiades"
-%}
+Test your robot on every kind of ground!
 
-To try to win these events, you will have to be **creative**, modifying your robots as you like while following the rules set out here:
+- [⏱️ Chrono challenge](/workshops/otto-mks/concepts/ottolympiades/chrono_race/): your robot, a straight line, set the best time!
+- [🚧 Obstacle course](/workshops/otto-mks/concepts/ottolympiades/obstacle_course/): cross a course strewn with obstacles in record time!
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/): two robots, one duel, only one left standing!
+- [💪 Tug of war](/workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/): two teams of 3 robots compete to pull their opponents over to their side!
 
-{% include message.html title="Coming soon!" message="Work in progress... Available soon!"
-status="is-warning" dismissable="false" icon="fas fa-exclamation-triangle" %}
+To try to win these events, you will have to be **creative**, modifying your robots as you like while following the [full rules of the Ottolympics](/workshops/otto-mks/concepts/ottolympiades/).
+
+{% include message.html title="An idea for an event?" message="Do you have other ideas of events for your OTTO-MKS? Let us know!"
+status="is-success" dismissable="false" icon="fas fa-lightbulb" %}
 
 **Imagine**, **test**, **iterate**, **program**, add **arms**, **sensors**, **lights**... in short, make the Otto-MKS project your own!
 

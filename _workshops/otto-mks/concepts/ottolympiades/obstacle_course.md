@@ -65,8 +65,10 @@ image="victory.png" %}
 
 {% include 3d-model.html model="OTTO_OBSTACLE_SCENE.glb" poster="poster.webp" fullscreen_modal=true %}
 
-## Autres épreuves  
+## Autres épreuves
 
-{% include card_collections.html  
-description="Testez votre robot sur tous les terrains !"  
-type="ottolympiades" %}
+Testez votre robot sur tous les terrains !
+
+- [⏱️ Chrono challenge](/workshops/otto-mks/concepts/ottolympiades/chrono_race/) : votre robot, une ligne droite, faites le meilleur temps !
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/) : deux robots, un duel, un seul reste debout !
+- [💪 Tir à la corde](/workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/) : deux équipes de 3 robots s'affrontent pour tirer les adversaires de leur côté !

@@ -23,16 +23,13 @@ Un socle de règles est commun à toutes les épreuves, et votre robot devra, av
 
 ## Homologation
 
-{%
-  include card_collections.html
-  description="Ensemble des règles à respecter pour participer aux épreuves !"
-  type="homologation"
-%}
+Avant sa première épreuve, votre robot passe au stand d'homologation. Consultez l'[ensemble des règles à respecter pour participer aux épreuves](/workshops/otto-mks/concepts/ottolympiades/homologation/).
 
 ## Epreuves
 
-{%
-  include card_collections.html
-  description="Testez votre robot sur tout les terrains !"
-  type="ottolympiades"
-%}
+Testez votre robot sur tous les terrains !
+
+- [⏱️ Chrono challenge](/workshops/otto-mks/concepts/ottolympiades/chrono_race/) : votre robot, une ligne droite, faites le meilleur temps !
+- [🚧 Course d'obstacle](/workshops/otto-mks/concepts/ottolympiades/obstacle_course/) : traversez un parcours semé d'obstacles en un temps record !
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/) : deux robots, un duel, un seul reste debout !
+- [💪 Tir à la corde](/workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/) : deux équipes de 3 robots s'affrontent pour tirer les adversaires de leur côté !

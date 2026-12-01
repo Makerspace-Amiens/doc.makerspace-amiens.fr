@@ -24,16 +24,13 @@ A common set of rules applies to all events, and before it can take part, your r
 
 ## Homologation
 
-{%
-  include card_collections.html
-  description="All the rules to follow in order to take part in the events!"
-  type="homologation"
-%}
+Before its first event, your robot goes through the homologation stand. Read [all the rules to follow in order to take part in the events](/workshops/otto-mks/concepts/ottolympiades/homologation/).
 
 ## Events
 
-{%
-  include card_collections.html
-  description="Test your robot on every kind of ground!"
-  type="ottolympiades"
-%}
+Test your robot on every kind of ground!
+
+- [⏱️ Chrono challenge](/workshops/otto-mks/concepts/ottolympiades/chrono_race/): your robot, a straight line, set the best time!
+- [🚧 Obstacle course](/workshops/otto-mks/concepts/ottolympiades/obstacle_course/): cross a course strewn with obstacles in record time!
+- [⚔️ Otto Sumo](/workshops/otto-mks/concepts/ottolympiades/sumo/): two robots, one duel, only one left standing!
+- [💪 Tug of war](/workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/): two teams of 3 robots compete to pull their opponents over to their side!
