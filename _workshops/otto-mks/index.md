@@ -17,10 +17,10 @@ special_section_label: Ottolympiades
 special_section_icon: fas fa-trophy
 special_section_desc: "Défis sportifs inter-étudiants pour tester les capacités de votre robot Otto-MKS lors de la journée des projets."
 specials:
-  - /workshops/otto-mks/concepts/otto-mks/ottolympiades/chrono_race/
-  - /workshops/otto-mks/concepts/otto-mks/ottolympiades/obstacle_course/
-  - /workshops/otto-mks/concepts/otto-mks/ottolympiades/sumo/
-  - /workshops/otto-mks/concepts/otto-mks/ottolympiades/tir_a_la_corde/
+  - /workshops/otto-mks/concepts/ottolympiades/chrono_race/
+  - /workshops/otto-mks/concepts/ottolympiades/obstacle_course/
+  - /workshops/otto-mks/concepts/ottolympiades/sumo/
+  - /workshops/otto-mks/concepts/ottolympiades/tir_a_la_corde/
 hardware:
   - /docs/references/hardware/reference-xiao/
   - /docs/references/hardware/xiao-ebook/
@@ -39,10 +39,10 @@ tutorials:
   - /workshops/otto-mks/tutorials/assemble-otto/
   - /docs/tutorials/electronics/remoteXY/
 how_to_guides:
-  - /docs/how-to-guides/design-rules/
+  - /docs/how-to-guides/3d-printing-design-rules/
   - /docs/how-to-guides/3d-printing-insert/
   - /docs/how-to-guides/fasteners-guide/
-  - /docs/how-to-guides/print-troubleshooting/
+  - /docs/how-to-guides/3d-printing-troubleshooting/
 ressources:
   - /workshops/otto-mks/references/otto-official/
 ---
@@ -64,4 +64,4 @@ Sur les bases de ce projet, nous avons créé une version sur mesure, made in **
 
 Par groupe de 3, vous devrez fabriquer votre propre **Otto-MKS** grâce aux tutoriels de ce projet, puis le faire évoluer comme vous le souhaitez en vue des **Ottolympiades**, le tournoi organisé lors de la journée des projets.
 
-En savoir plus sur [le robot Otto](/workshops/otto-mks/concepts/otto-mks/informations/) et le [règlement complet des Ottolympiades](/workshops/otto-mks/concepts/otto-mks/ottolympiades/).
+En savoir plus sur [le robot Otto](/workshops/otto-mks/concepts/informations/) et le [règlement complet des Ottolympiades](/workshops/otto-mks/concepts/ottolympiades/).
