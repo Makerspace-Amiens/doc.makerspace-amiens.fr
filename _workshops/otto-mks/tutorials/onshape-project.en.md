@@ -128,6 +128,6 @@ content="At the top of your document, click the **Share** button.
 In the window that opens, tick the **Share** box, then add the addresses of all the members of the group **as well as those of your teachers.**  
 
 - **<adrien.bracq@unilasalle.fr>**
-- **<remi.lacombe@etu.unilasalle.fr>**"
+- **<camille.chaud@unilasalle.fr>**"
 image="image-10.png"
 %}

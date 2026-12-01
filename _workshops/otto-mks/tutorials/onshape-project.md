@@ -127,6 +127,6 @@ content="En haut de votre document, cliquez sur le bouton **Partager**.
 Dans la fenêtre qui s'ouvre, cochez la case **Partager**, puis ajoutez les adresses de tous les membres du groupe **ainsi que celle de vos enseignants.**  
 
 - **<adrien.bracq@unilasalle.fr>**
-- **<remi.lacombe@etu.unilasalle.fr>**"
+- **<camille.chaud@unilasalle.fr>**"
 image="image-10.png"
 %}
