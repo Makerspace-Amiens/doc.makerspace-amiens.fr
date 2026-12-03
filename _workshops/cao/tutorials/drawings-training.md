@@ -40,12 +40,19 @@ title ="Sélectionnez vos pièces"
 content ="Pour chaque pièce d'initiation à réaliser sur OnShape, vous utiliserez **un seul et même projet**. Dans ce projet, vous allez créer un dossier (voir animation ci-contre) que vous renommerez en **Entrainement**. Ensuite, chaque pièce sera créée dans un **Part Studio** renommé avec le nom de votre pièce."
 image ="opera_XwzVfGjKxn.gif"%}
 
-## Pièces d'entrainement
+## Pièces d'entrainement - Difficulté 1
 
 {% include plan_card.html
     title="Pièce 03 - Équerre de fixation"
     image="03.png"
     difficulty=1
+%}
+
+{% include plan_card.html
+    title="Pièce 18 - Equerre"
+    image="18.png"
+    difficulty=1
+    content=""
 %}
 
 {% include plan_card.html
@@ -60,38 +67,12 @@ image ="opera_XwzVfGjKxn.gif"%}
     difficulty=1
 %}
 
-{% include plan_card.html
-    title="Pièce 01 - Levier usiné"
-    image="01.png"
-    difficulty=3
-    content="**Conseil :** prenez le temps de réfléchir à l’ordre de conception et à la position des plans de référence avant de commencer le modèle. Cela vous évitera des contraintes inutiles ou des ajustements complexes par la suite."
-%}
-
-{% include plan_card.html
-    title="Pièce 06 - Berceau de support"
-    image="06.png"
-    difficulty=3
-    content="**Conseil :** pensez à créer des plans de construction et à réaliser la découpe cylindrique dans une fonction séparée."
-%}
+## Pièces d'entrainement - Difficulté 2
 
 {% include plan_card.html
     title="Pièce 07 - Support à rainure cylindrique"
     image="07.png"
     difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 08 - Châssis porteur ajouré"
-    image="08.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 09 - Support d’articulation"
-    image="09.png"
-    difficulty=3
     content=""
 %}
 
@@ -117,58 +98,9 @@ image ="opera_XwzVfGjKxn.gif"%}
 %}
 
 {% include plan_card.html
-    title="Pièce 13 - Support de serrage"
-    image="13.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 14 - Moyeu à trois branches"
-    image="14.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 15 - Bride ovale"
-    image="15.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 16 - Arbre porte-pièce"
-    image="16.jpg"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 17 - Support à rainures"
-    image="17.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 18 - Equerre"
-    image="18.png"
-    difficulty=1
-    content=""
-%}
-
-{% include plan_card.html
     title="Pièce 19 - Palier ouvert"
     image="19.png"
     difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 20 - Chape double ovale"
-    image="20.png"
-    difficulty=3
     content=""
 %}
 
@@ -178,6 +110,7 @@ image ="opera_XwzVfGjKxn.gif"%}
     difficulty=2
     content=""
 %}
+
 {% include plan_card.html
     title="Pièce 1015 - Moyeu à trois branches ajouré"
     image="1015.png"
@@ -249,13 +182,6 @@ image ="opera_XwzVfGjKxn.gif"%}
 %}
 
 {% include plan_card.html
-    title="Pièce 31 - Corps galbé à ouïes"
-    image="31.png"
-    difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
     title="Pièce 32 - Support à perçages multiples"
     image="32.png"
     difficulty=2
@@ -284,13 +210,6 @@ image ="opera_XwzVfGjKxn.gif"%}
 %}
 
 {% include plan_card.html
-    title="Pièce 36 - Poignée profilée"
-    image="36.png"
-    difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
     title="Pièce 37 - Console à renfort cintré"
     image="37.png"
     difficulty=2
@@ -314,13 +233,6 @@ image ="opera_XwzVfGjKxn.gif"%}
 {% include plan_card.html
     title="Pièce 40 - Biellette à anneau"
     image="40.png"
-    difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
-    title="Pièce 41 - Jonction tubulaire multi-axes"
-    image="41.png"
     difficulty=2
     content=""
 %}
@@ -357,5 +269,98 @@ image ="opera_XwzVfGjKxn.gif"%}
     title="Pièce 731 - Bride à collerette"
     image="731.png"
     difficulty=2
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 06 - Berceau de support"
+    image="06.png"
+    difficulty=2
+    content="**Conseil :** pensez à créer des plans de construction et à réaliser la découpe cylindrique dans une fonction séparée."
+%}
+
+{% include plan_card.html
+    title="Pièce 09 - Support d’articulation"
+    image="09.png"
+    difficulty=2
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 17 - Support à rainures"
+    image="17.png"
+    difficulty=2
+    content=""
+%}
+
+## Pièces d'entrainement - Difficulté 3
+
+{% include plan_card.html
+    title="Pièce 31 - Corps galbé à ouïes"
+    image="31.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 41 - Jonction tubulaire multi-axes"
+    image="41.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 01 - Levier usiné"
+    image="01.png"
+    difficulty=3
+    content="**Conseil :** prenez le temps de réfléchir à l’ordre de conception et à la position des plans de référence avant de commencer le modèle. Cela vous évitera des contraintes inutiles ou des ajustements complexes par la suite."
+%}
+
+{% include plan_card.html
+    title="Pièce 08 - Châssis porteur ajouré"
+    image="08.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 13 - Support de serrage"
+    image="13.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 14 - Moyeu à trois branches"
+    image="14.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 15 - Bride ovale"
+    image="15.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 16 - Arbre porte-pièce"
+    image="16.jpg"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 20 - Chape double ovale"
+    image="20.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Pièce 36 - Poignée profilée"
+    image="36.png"
+    difficulty=3
     content=""
 %}

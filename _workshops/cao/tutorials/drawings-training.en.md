@@ -41,12 +41,19 @@ title ="Choose your parts"
 content ="For every beginner part to make in OnShape, you will use **one and the same project**. In this project, create a folder (see the animation opposite) and rename it **Entrainement** (practice). Each part is then created in a **Part Studio** renamed with the name of your part."
 image ="opera_XwzVfGjKxn.gif"%}
 
-## Practice parts
+## Practice parts - Difficulty 1
 
 {% include plan_card.html
     title="Part 03 - Mounting bracket"
     image="03.png"
     difficulty=1
+%}
+
+{% include plan_card.html
+    title="Part 18 - Angle bracket"
+    image="18.png"
+    difficulty=1
+    content=""
 %}
 
 {% include plan_card.html
@@ -61,38 +68,12 @@ image ="opera_XwzVfGjKxn.gif"%}
     difficulty=1
 %}
 
-{% include plan_card.html
-    title="Part 01 - Machined lever"
-    image="01.png"
-    difficulty=3
-    content="**Tip:** take the time to think about the order of design and the position of the reference planes before starting the model. It will save you needless constraints or complex adjustments later."
-%}
-
-{% include plan_card.html
-    title="Part 06 - Support cradle"
-    image="06.png"
-    difficulty=3
-    content="**Tip:** remember to create construction planes and to make the cylindrical cut in a separate feature."
-%}
+## Practice parts - Difficulty 2
 
 {% include plan_card.html
     title="Part 07 - Support with cylindrical groove"
     image="07.png"
     difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 08 - Open load-bearing frame"
-    image="08.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 09 - Hinge support"
-    image="09.png"
-    difficulty=3
     content=""
 %}
 
@@ -118,58 +99,9 @@ image ="opera_XwzVfGjKxn.gif"%}
 %}
 
 {% include plan_card.html
-    title="Part 13 - Clamping support"
-    image="13.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 14 - Three-arm hub"
-    image="14.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 15 - Oval flange"
-    image="15.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 16 - Workholding arbor"
-    image="16.jpg"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 17 - Grooved support"
-    image="17.png"
-    difficulty=3
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 18 - Angle bracket"
-    image="18.png"
-    difficulty=1
-    content=""
-%}
-
-{% include plan_card.html
     title="Part 19 - Open bearing"
     image="19.png"
     difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 20 - Double oval clevis"
-    image="20.png"
-    difficulty=3
     content=""
 %}
 
@@ -179,6 +111,7 @@ image ="opera_XwzVfGjKxn.gif"%}
     difficulty=2
     content=""
 %}
+
 {% include plan_card.html
     title="Part 1015 - Open three-arm hub"
     image="1015.png"
@@ -250,13 +183,6 @@ image ="opera_XwzVfGjKxn.gif"%}
 %}
 
 {% include plan_card.html
-    title="Part 31 - Curved body with vents"
-    image="31.png"
-    difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
     title="Part 32 - Multi-hole support"
     image="32.png"
     difficulty=2
@@ -285,13 +211,6 @@ image ="opera_XwzVfGjKxn.gif"%}
 %}
 
 {% include plan_card.html
-    title="Part 36 - Profiled handle"
-    image="36.png"
-    difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
     title="Part 37 - Bracket with curved gusset"
     image="37.png"
     difficulty=2
@@ -315,13 +234,6 @@ image ="opera_XwzVfGjKxn.gif"%}
 {% include plan_card.html
     title="Part 40 - Link with ring"
     image="40.png"
-    difficulty=2
-    content=""
-%}
-
-{% include plan_card.html
-    title="Part 41 - Multi-axis tubular joint"
-    image="41.png"
     difficulty=2
     content=""
 %}
@@ -358,5 +270,98 @@ image ="opera_XwzVfGjKxn.gif"%}
     title="Part 731 - Collared flange"
     image="731.png"
     difficulty=2
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 06 - Support cradle"
+    image="06.png"
+    difficulty=2
+    content="**Tip:** remember to create construction planes and to make the cylindrical cut in a separate feature."
+%}
+
+{% include plan_card.html
+    title="Part 09 - Hinge support"
+    image="09.png"
+    difficulty=2
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 17 - Grooved support"
+    image="17.png"
+    difficulty=2
+    content=""
+%}
+
+## Practice parts - Difficulty 3
+
+{% include plan_card.html
+    title="Part 31 - Curved body with vents"
+    image="31.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 41 - Multi-axis tubular joint"
+    image="41.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 01 - Machined lever"
+    image="01.png"
+    difficulty=3
+    content="**Tip:** take the time to think about the order of design and the position of the reference planes before starting the model. It will save you needless constraints or complex adjustments later."
+%}
+
+{% include plan_card.html
+    title="Part 08 - Open load-bearing frame"
+    image="08.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 13 - Clamping support"
+    image="13.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 14 - Three-arm hub"
+    image="14.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 15 - Oval flange"
+    image="15.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 16 - Workholding arbor"
+    image="16.jpg"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 20 - Double oval clevis"
+    image="20.png"
+    difficulty=3
+    content=""
+%}
+
+{% include plan_card.html
+    title="Part 36 - Profiled handle"
+    image="36.png"
+    difficulty=3
     content=""
 %}
