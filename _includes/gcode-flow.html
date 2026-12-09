@@ -1,0 +1,17 @@
+{%- comment -%}
+Animation pédagogique du trajet d'un programme G-code : logiciel d'envoi, carte GRBL,
+moteurs et broche, avec la position de l'outil vue de dessus (lecture, pas à pas, vitesse).
+  {% include gcode-flow.html %}
+Le script assets/js/gcode-flow.js n'est chargé qu'une fois par page. Libellés en
+français, écrits dans le script.
+{%- endcomment -%}
+<gcode-flow></gcode-flow>
+<script>
+(function () {
+  if (window.chargementGcodeFlow) return;
+  window.chargementGcodeFlow = true;
+  var s = document.createElement("script");
+  s.src = "{{ '/assets/js/gcode-flow.js' | relative_url }}";
+  document.head.appendChild(s);
+})();
+</script>
