@@ -70,6 +70,7 @@ exclude:
   - _workshops/certification-securite/notes.md
   - _workshops/portfolio-ingenieur/notes.md
   - _workshops/robotique-mobile/notes.md
+  - _workshops/machine-week/notes.md
 
 # Assistant IA (widget Otto en bas à droite, _includes/help-bot.html)
 help_bot:
