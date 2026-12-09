@@ -203,7 +203,7 @@ Un deck est un `.md` avec `layout: slides` (ex. `_workshops/<slug>/slides/<deck>
 - Chaque `---` du corps (précédé d'une ligne vide, sinon il devient un titre setext) sépare deux slides : le layout découpe le HTML rendu sur `<hr />`. Ne pas utiliser `---` pour autre chose dans un deck.
 - Markdown kramdown complet : includes Liquid, Mermaid (` ```mermaid! `, dessiné à l'affichage de sa slide car reveal.css masque les autres en `display: none`), KaTeX, `{: .fragment}` pour une apparition progressive, `<aside class="notes" markdown="1">` pour les notes orateur (touche `S`), `<div class="columns" markdown="1">` pour deux colonnes.
 - Habillage inspiré du masque PowerPoint UniLaSalle (rouge du site `#ef2e31`, police Inter, logos dans `assets/img/slides/`) : couverture rouge générée depuis le front matter (trait en L blanc épais, texte calé sur le trait, logo centré en bas), slides de contenu avec petite flèche ↗ et bandeau rouge bas (numéro + logo, `class="no-band"` pour le retirer), `class="slide-section"` = slide de transition rouge avec trait en L épais à angle arrondi, texte calé en bas sur le trait (il monte si le titre s'allonge), logo UniLaSalle centré en bas et texte noir, slide de fin automatique (logo « Demain commence ici » sur grande flèche en filigrane partant du haut, `end_slide: false` pour la retirer). Les listes numérotées s'affichent en `01`, `02`... rouges (sommaire). Flèches SVG dans `_includes/reveal-arrows.html`. Le masque `.pptx` source n'est pas versionné (il serait publié tel quel).
-- Vérification visuelle possible : servir `_site` (`python3 -m http.server`) et `firefox --headless --no-remote --profile ~/dossier-visible/p --screenshot ~/dossier-visible/s.png "http://localhost:PORT/...#/N"` (Firefox snap : profil et sortie dans un dossier **non caché** du home, pas dans `/tmp` ni `~/.cache`). Pour voir une slide avec ses fragments affichés : `#/H/V/F` (ex. `#/13/0/2`), sinon un débordement dû aux fragments passe inaperçu.
+- Vérification visuelle possible : servir `_site` (`python3 -m http.server`) et `firefox --headless --no-remote --profile ~/dossier-visible/p --screenshot ~/dossier-visible/s.png "http://localhost:PORT/...#/N"` (Firefox snap : profil et sortie dans un dossier **non caché** du home, pas dans `/tmp` ni `~/.cache`). Pour voir une slide avec ses fragments affichés : `#/H/V/F` (ex. `#/13/0/2`), sinon un débordement dû aux fragments passe inaperçu. Un graphique (Chart.js, chargé après l'événement `load`) sort vide sur ces captures : faire la capture d'une page locale qui contient la slide dans une `<iframe>` et une image servie avec 7 s de retard, ce qui repousse le `load`.
 - Attributs d'une slide : commentaire `<!-- .slide: data-auto-animate data-background-color="#ef2e31" class="slide-section" -->` n'importe où dans la slide (traité par `_includes/reveal-section.html`). Slide de titre : `title_slide_attrs` / `title_slide_class` dans le front matter. Fond sombre : ajouter `class="has-dark-background"` (reveal ne le détecte que pour `data-background-color`) pour passer le texte en blanc.
 - **Pas d'apparition progressive du texte** dans les decks d'Alban (atelier `microcontroleur`) : aucun `{: .fragment}`, il les trouve gênants à la lecture. Pour mettre une phrase en avant, `{: .highlight-red}` seul (rouge affiché d'emblée, règle `.highlight-red:not(.fragment)` de `slides.scss`). Le surlignage de code par étapes (`data-line-numbers`) reste permis. Pas non plus de pastilles d'activité (`activity-meta`) dans ces decks : il les a retirées (le chrono automatique n'y est donc pas disponible).
 - Slides verticales : `<!-- .down -->` sépare des sous-slides à l'intérieur d'une slide.
@@ -221,7 +221,7 @@ Un deck est un `.md` avec `layout: slides` (ex. `_workshops/<slug>/slides/<deck>
 
 ## Widget « Besoin d'aide ? » (assistant IA)
 
-Otto (frame 1 de l'animation de la home, recadrée dans `assets/img/otto-help.webp`) et une bulle en bas à droite de toutes les pages, lien vers l'assistant IA (nouvel onglet). URL et libellé dans `_config.yml` (`help_bot.url`, `help_bot.label`, prioritaire en français), libellés anglais dans `_data/i18n.yml` (`help_bot_label`, `help_bot_aria`), markup dans `_includes/help-bot.html`, style dans `assets/css/_help-bot.scss`.
+L'assistant s'appelle **Ottonio** (nom à utiliser dans les pages qui en parlent, ex. syllabus de `machine-week`). Otto (frame 1 de l'animation de la home, recadrée dans `assets/img/otto-help.webp`) et une bulle en bas à droite de toutes les pages, lien vers l'assistant IA (nouvel onglet). URL et libellé dans `_config.yml` (`help_bot.url`, `help_bot.label`, prioritaire en français), libellés anglais dans `_data/i18n.yml` (`help_bot_label`, `help_bot_aria`), markup dans `_includes/help-bot.html`, style dans `assets/css/_help-bot.scss`.
 
 - Injecté via `_includes/footer-scripts.html`, qui surcharge l'include vide du thème : il est inclus par tous les layouts sauf `slides.html` (pas de widget sur les decks). Tout script ou widget global au site va dans ce fichier.
 - Masquer sur une page : `help_bot: false` dans son front matter. Sur mobile, seule la mascotte s'affiche (pas de bulle).
@@ -338,6 +338,14 @@ Structure de l'atelier (depuis le 2026-11-02) : les **trois CM d'abord**, puis l
 ```
 
 `protocols` : un ou plusieurs bus parmi `uart`, `i2c`, `spi`, `can`, séparés par des virgules (défaut : les 4) ; `summary=true` ajoute un tableau comparatif. Web Component `<bus-protocols>` dans `assets/js/bus-protocols.js`, chargé une fois par page, forcé en thème clair. Libellés en français, écrits dans le script (ils restent en français sur les pages `.en.md`). Utilisé dans le concept `bus-communication` de l'atelier `microcontroleur`.
+
+**Animation du trajet d'un G-code** (logiciel d'envoi → carte GRBL → moteurs ou broche, réponse « ok », outil vu de dessus, hauteur Z, état de la broche ; boutons lecture, ligne suivante, vitesse) :
+
+```liquid
+{% include gcode-flow.html %}
+```
+
+Programme fixe (un carré de 40 mm fraisé à 1 mm) et libellés en français, écrits dans `assets/js/gcode-flow.js` (Web Component `<gcode-flow>`, chargé une fois par page). Utilisé dans le syllabus de l'atelier `machine-week`.
 
 **Visionneuse 3D** (`model-viewer`) et **KiCanvas** (schémas KiCad) : activés automatiquement via `documentation.html` — utiliser les balises HTML natives `<model-viewer>` et `<kicanvas-schematic>`.
 
