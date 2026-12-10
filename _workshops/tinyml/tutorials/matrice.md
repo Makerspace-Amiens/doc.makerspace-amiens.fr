@@ -155,85 +155,110 @@ content="Dans le dossier matrice-de-confusion, créez un fichier Python nommé t
 Avant de lancer le script, installez ses deux bibliothèques avec la commande `py -m pip install pyserial numpy`. Attention : il faut installer `pyserial` et non `serial`, qui est un autre paquet.
 
 ```cpp
+
 import os
 import time
 import numpy as np
 import serial
 
-PORT = "COM9"                 # Port affiché dans Arduino IDE > Outils > Port
-FICHIER = "test_data.bin"     # 1 octet de classe + 27 648 octets de pixels par image
+PORT = "COM9"                 # À adapter au port de l'ESP32
+FICHIER = "test_data.bin"
 SEUIL = 0.57
 
-TAILLE_IMAGE = 96 * 96 * 3
-TAILLE_BLOC = 1 + TAILLE_IMAGE
-NB_IMAGES = os.path.getsize(FICHIER) // TAILLE_BLOC
+TAILLE_IMAGE = 96 * 96 * 3    # 27 648 octets de pixels
+TAILLE_BLOC = 1 + TAILLE_IMAGE  # 1 octet de classe + pixels
+
+# Calculer le nombre d'images, et vérifier que le fichier est complet
+taille_fichier = os.path.getsize(FICHIER)
+NB_IMAGES, reste = divmod(taille_fichier, TAILLE_BLOC)
+
+if reste != 0:
+    raise ValueError(
+        f"Fichier incomplet : {reste} octet(s) ne forment pas un enregistrement complet."
+    )
+
+print(f"Taille du fichier : {taille_fichier} octets")
+print(f"Nombre d'images : {NB_IMAGES}")
+
+# Ouvrir la connexion série avec l'ESP32
+ser = serial.Serial(PORT, 115200, timeout=2)
+time.sleep(2)  # L'ESP32 peut redémarrer à l'ouverture du port
 
 # Attendre que l'ESP32 réponde « PRET »
-ser = serial.Serial(PORT, 115200, timeout=2)
-time.sleep(2)  # La carte peut redémarrer à l'ouverture du port
-
 for essai in range(5):
     ser.reset_input_buffer()
     ser.write(b"R")
+    ser.flush()
 
     if ser.readline().strip() == b"PRET":
         break
 else:
     ser.close()
     raise SystemExit(
-        "Pas de réponse de l'ESP32 (mauvais port ou moniteur série ouvert ?)"
+        "Pas de réponse de l'ESP32 : vérifie le port COM et ferme le Moniteur série Arduino."
     )
 
 ser.timeout = 10
 
-# Matrice : lignes = classes réelles, colonnes = classes prédites
+# Lignes = classes réelles ; colonnes = classes prédites
 # 0 = chat, 1 = chien
 matrice = np.zeros((2, 2), dtype=int)
 
-print(f"Test sur {NB_IMAGES} images...")
+try:
+    with open(FICHIER, "rb") as f:
+        for i in range(NB_IMAGES):
+            bloc = f.read(TAILLE_BLOC)
 
-with open(FICHIER, "rb") as f:
-    for i in range(NB_IMAGES):
-        bloc = f.read(TAILLE_BLOC)
+            # Vérifier que l'enregistrement est complet
+            if len(bloc) != TAILLE_BLOC:
+                raise SystemExit(f"Bloc incomplet à l'image {i + 1}.")
 
-        vraie_classe = bloc[0]
-        pixels = np.frombuffer(bloc[1:], dtype=np.uint8)
+            vraie_classe = bloc[0]
 
-        # Convertir les pixels uint8 [0, 255] en int8 [-128, 127]
-        image_int8 = (pixels.astype(np.int16) - 128).astype(np.int8)
+            if vraie_classe not in (0, 1):
+                raise SystemExit(
+                    f"Étiquette incorrecte pour l'image {i + 1} : {vraie_classe}"
+                )
 
-        # Envoyer l'image à l'ESP32 par petits morceaux
-        donnees = b"I" + bytes([vraie_classe]) + image_int8.tobytes()
+            pixels = np.frombuffer(bloc[1:], dtype=np.uint8)
 
-        for debut in range(0, len(donnees), 512):
-            ser.write(donnees[debut:debut + 512])
-            ser.flush()
-            time.sleep(0.002)
+            # Conversion uint8 [0, 255] vers int8 [-128, 127].
+            # Cette conversion suppose scale = 1/255 et zero_point = -128.
+            image_int8 = (pixels.astype(np.int16) - 128).astype(np.int8)
 
-        # Lire le score renvoyé par l'ESP32
-        reponse = ser.readline().decode(errors="ignore").strip()
+            # Envoyer à l'ESP32 : « I », classe réelle, puis pixels int8
+            donnees = b"I" + bytes([vraie_classe]) + image_int8.tobytes()
 
-        if not reponse.startswith("S,"):
-            ser.close()
-            raise SystemExit(
-                f"Image {i} : réponse inattendue de l'ESP32 : {reponse!r}"
-            )
+            for debut in range(0, len(donnees), 512):
+                ser.write(donnees[debut:debut + 512])
+                ser.flush()
+                time.sleep(0.002)
 
-        score = float(reponse[2:])
-        classe_predite = 1 if score >= SEUIL else 0
+            # Lire le score renvoyé par l'ESP32
+            reponse = ser.readline().decode(errors="ignore").strip()
 
-        matrice[vraie_classe][classe_predite] += 1
+            if not reponse.startswith("S,"):
+                raise SystemExit(
+                    f"Image {i + 1} : réponse inattendue de l'ESP32 : {reponse!r}"
+                )
 
-        if (i + 1) % 500 == 0:
-            precision_provisoire = 100 * np.trace(matrice) / matrice.sum()
-            print(
-                f"{i + 1}/{NB_IMAGES}, "
-                f"précision provisoire : {precision_provisoire:.1f} %"
-            )
+            score = float(reponse[2:])
+            classe_predite = 1 if score >= SEUIL else 0
+            matrice[vraie_classe][classe_predite] += 1
 
-# Signaler la fin du test et fermer la connexion
-ser.write(b"F")
-ser.close()
+            if (i + 1) % 500 == 0:
+                precision_provisoire = 100 * np.trace(matrice) / matrice.sum()
+                print(
+                    f"{i + 1}/{NB_IMAGES}, "
+                    f"précision provisoire : {precision_provisoire:.1f} %"
+                )
+
+    # Signaler la fin du test
+    ser.write(b"F")
+    ser.flush()
+
+finally:
+    ser.close()
 
 # Afficher la matrice de confusion
 print("\nMatrice de confusion")
@@ -241,8 +266,13 @@ print("                 Prédit chat  Prédit chien")
 print(f"Vrai chat        {matrice[0][0]:11d}  {matrice[0][1]:12d}")
 print(f"Vrai chien       {matrice[1][0]:11d}  {matrice[1][1]:12d}")
 
-precision = 100 * np.trace(matrice) / matrice.sum()
-print(f"\nPrécision globale : {precision:.2f} %")
+total = matrice.sum()
+if total > 0:
+    precision = 100 * np.trace(matrice) / total
+    print(f"\nTotal testé : {total} images")
+    print(f"Précision globale : {precision:.2f} %")
+else:
+    print("\nAucune image n'a été testée.")
 
 ```
 
