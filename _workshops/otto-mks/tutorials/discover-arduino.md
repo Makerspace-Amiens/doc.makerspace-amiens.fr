@@ -48,7 +48,7 @@ Dans notre cas par exemple, nous allons utiliser une carte spéficique au projet
 - Une consommation énergétique faible.
 - Une compatibilité avec les bibliothèques Arduino.
 
-Vous pouvez retrouver une description plus complète de la carte ([sur la page dédiée.](https://doc.makerspace-amiens.fr/workshops/otto-mks/tutorials/discover-otto-pcb/?project=otto-mks))
+Vous pouvez retrouver une description plus complète de la carte [sur la page dédiée.](/workshops/otto-mks/tutorials/discover-otto-pcb/?project=otto-mks)
 
 ---
 
