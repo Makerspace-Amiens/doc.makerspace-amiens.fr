@@ -71,6 +71,6 @@ icon = "fas fa-exclamation" %}
 greyBackground = false
 image = "printerlab.png"
 title = "Printing"
-content = "Copy the downloaded file to a **USB stick**, go to the **PrinterLab** and follow [this tutorial](https://makerspace-amiens.fr/fab-additive/docs/tutorials/imprimer-une-piece/)" %}
+content = "Copy the downloaded file to a **USB stick**, go to the **PrinterLab** and follow [this tutorial](/docs/tutorials/production/imprimer-une-piece/)" %}
 
-While your parts are printing, follow the next tutorials carefully, starting with **discovering the electronic board**! [**04 - Discover the Otto board**](../../tutoriels/04-discover-otto-pcb/)
+While your parts are printing, follow the next tutorials carefully, starting with **discovering the electronic board**! [**04 - Discover the Otto board**](/workshops/otto-mks/tutorials/discover-otto-pcb/?project=otto-mks)

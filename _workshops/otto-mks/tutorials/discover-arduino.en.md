@@ -49,7 +49,7 @@ In our case, for example, we use a board specific to the Otto-MKS project, based
 - Low power consumption.
 - Compatibility with Arduino libraries.
 
-You can find a fuller description of the board [on the dedicated page.](../../tutoriels/04-discover-otto-pcb)
+You can find a fuller description of the board [on the dedicated page.](/workshops/otto-mks/tutorials/discover-otto-pcb/?project=otto-mks)
 
 ---
 

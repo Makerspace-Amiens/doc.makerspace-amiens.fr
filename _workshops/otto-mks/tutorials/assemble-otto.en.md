@@ -21,7 +21,7 @@ difficulty: 2
 ---
 Now that your parts are printed, follow this guide to assemble your Otto-MKS!
 
-{% include message.html title="Warning" message="**Before assembling your robot**, and for the build to go as smoothly as possible, you must have followed all the [**previous tutorials**](../pages/tutoriels/)!
+{% include message.html title="Warning" message="**Before assembling your robot**, and for the build to go as smoothly as possible, you must have followed all the [**previous tutorials**](/workshops/otto-mks/)!
 
 **Take your time** at each step and check your assembly regularly, in particular the **type of screw** to use." status="is-warning" dismissable="true" icon="fas fa-triangle-exclamation" %}
 
@@ -54,7 +54,7 @@ title="Step 3 - Fitting the servo horns"
 content="**Cut** two servo horns as shown, then insert them into the **Leg** parts.  
 Push the horns **all the way into the slots provided.**" %}
 
-{% include message.html title="Warning" message="For the next step, you will need the code written earlier in [**the servo motor tutorial**](https://makerspace-amiens.fr/otto-mks/docs/tutoriels/08-servomotor/), which sets them to **90°**" status="is-warning" dismissable="true" icon="fas fa-triangle-exclamation" %}
+{% include message.html title="Warning" message="For the next step, you will need the code written earlier in [**the servo motor tutorial**](/docs/tutorials/electronics/servomotor/?project=otto-mks), which sets them to **90°**" status="is-warning" dismissable="true" icon="fas fa-triangle-exclamation" %}
 
 {% include message.html title="Warning" message="Servo motors are **very fragile**: **avoid forcing them to rotate by hand as far as possible**, or you risk damaging the internal mechanical parts!" status="is-danger" dismissable="true" icon="fas fa-solid fa-skull-crossbones" %}
 
@@ -63,7 +63,7 @@ greyBackground = false
 image = "step 4.png"
 title="Step 4 - Fitting the legs"
 
-content="Connect the two servo motors to the **electronic board** and run your [**90° positioning** code](https://makerspace-amiens.fr/otto-mks/docs/tutoriels/08-servomotor/).  
+content="Connect the two servo motors to the **electronic board** and run your [**90° positioning** code](/docs/tutorials/electronics/servomotor/?project=otto-mks).  
 Then fit the **legs** onto the **servo shafts**, in the **position shown**.
 Unplug the servo motors and check that the **end stops** are at **90° either side of the neutral position**.
 " %}
@@ -94,7 +94,7 @@ content="Screw the servo horns in firmly.
 **⚠️ Check the type of screw**
 " %}
 
-{% include message.html title="Warning" message="For the next step, you will need the code written earlier in [**the servo motor tutorial**](https://makerspace-amiens.fr/otto-mks/docs/tutoriels/08-servomotor/), which sets them to **90°**" status="is-warning" dismissable="true" icon="fas fa-triangle-exclamation" %}
+{% include message.html title="Warning" message="For the next step, you will need the code written earlier in [**the servo motor tutorial**](/docs/tutorials/electronics/servomotor/?project=otto-mks), which sets them to **90°**" status="is-warning" dismissable="true" icon="fas fa-triangle-exclamation" %}
 
 {% include step-tuto.html
 greyBackground = false
@@ -102,7 +102,7 @@ image = "step 8A.png"
 image_2 = "step 8B.png"
 title="Step 8 - Fitting the foot servo motors"
 
-content="Connect the two servo motors to the **electronic board** and run your [**90° positioning** code](https://makerspace-amiens.fr/otto-mks/docs/tutoriels/08-servomotor/).  
+content="Connect the two servo motors to the **electronic board** and run your [**90° positioning** code](/docs/tutorials/electronics/servomotor/?project=otto-mks).  
   
 Then insert the **servo motors** into the **Foot** parts in the **position shown**.
   
