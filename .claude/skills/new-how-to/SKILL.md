@@ -96,6 +96,11 @@ Description concise. Commandes ou captures si nécessaire.
 - Orienté tâche, pas pédagogique : pas de digression explicative, lier un concept
   existant à la place.
 - `difficulty` au moins 2 (le guide suppose des bases).
+- Ton adulte : le public est fait d'élèves ingénieurs. Pas de « défi », de « mission », de « bravo ! » ni de ton ludique ou enfantin : exercice, positionnement, projet, sujet, objectif, critères de validation
+- Listes à cocher (`- [ ]`) : chaque élément commence par une majuscule et finit par un point
+- Écrire en français, pas traduire de l'anglais : relire chaque phrase pour chasser les calques (« ce qui marche », « démo », « script » pour un programme) ; garder les termes du métier (kerf)
+- Rédiger en enseignant : expliquer le pourquoi avant le comment, en phrases construites, jamais de formule lapidaire ou caricaturale
+- Formulation neutre, jamais à la première personne (plusieurs intervenants possibles) : « à présenter à l'encadrant », pas « présentez-moi »
 - Jamais de tiret cadratin `—` dans le contenu rédigé, front matter et paramètres
   d'include inclus (cf. `CLAUDE.md`).
 - Une valeur de front matter contenant ` : ` doit être entre guillemets.

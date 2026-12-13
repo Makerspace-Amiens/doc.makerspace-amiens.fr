@@ -269,6 +269,12 @@ Les étudiants de I2 ont dupliqué le template le 2026-09-25 (commit `f258512`).
 
 ---
 
+## Atelier `machine-week` : structure par jour
+
+Depuis le 2026-12-13, chaque jour a **un deck** (`slides/<jour>.md`, projeté en ouverture de journée et consultable par les étudiants) et **une suite de pages d'activité courtes** dans `<jour>/` (objectif, étapes `step-tuto`, critères de validation). Sur `index.md`, une section `special_sections` par jour liste le deck puis les activités dans l'ordre ; les mêmes activités sont enchaînées dans `tutorials:` (barre de progression, Précédent / Suivant). Les pages de Méthodologie (`creer-repo-template`, `publier-son-site`, `journal-de-bord`) y figurent aussi, liées avec `?project=machine-week`. Lundi est fait ; mardi à vendredi sont encore les anciennes feuilles de route `jours/<jour>.md`, à découper de la même façon. Vocabulaire : les cinq propositions sont des **sujets** (`sujets.md`), le travail de l'équipe est son **projet**, ce qu'exécute la machine est la **tâche**, et vendredi a lieu la **démonstration** (jamais « mission » ni « démo »). Les rôles d'équipe sont **uniquement techniques** (mécanique et conception, électronique, G-code et logiciel, à plusieurs par rôle) : pas de chef de projet. Le journal de bord est **commun à l'équipe**, pas individuel.
+
+---
+
 ## Atelier `microcontroleur` et firmware de référence
 
 Le **firmware de référence** du Pong (PlatformIO, XIAO ESP32S3, écran ST7789) est dans le dossier `fw/` du repo [Makerspace-Amiens/workshop-microcontroller](https://github.com/Makerspace-Amiens/workshop-microcontroller), avec le reste du projet (PCB...). Il fixe les noms, les constantes et le style du code des tutoriels : le relire avant de modifier les TD, et garder leur code aligné dessus. Le Pong des TD est une version **allégée** (un joueur, sans découpage en modules) ; le reste du firmware (second joueur, ordinateur, modules, angle de rebond) figure en « Pour aller plus loin ».
@@ -384,8 +390,12 @@ Règles importantes à respecter :
 - Ligne vide avant et après les listes et les blocs de code.
 - Nommer les langages des blocs de code (` ```bash `, ` ```cpp `, etc.).
 - **Ne pas encadrer de `< >` les URLs à l'intérieur des paramètres Liquid** (`items=`, `content=`, etc.) : markdownlint le fait par erreur lors d'un auto-fix.
+- **Ton adulte** : le public est fait d'élèves ingénieurs. Pas de vocabulaire ni de ton ludique ou enfantin (« défi », « mission », « bravo ! », « à toi de jouer »...) : parler d'exercice, de positionnement, de projet, de sujet, d'objectif, de critères de validation. Demandé par Adrien le 2026-12-13.
+- **Écrire en français, pas traduire de l'anglais** : relire chaque phrase pour chasser les calques (« mission réussie une fois », « ce qui marche », « démo », « script » pour un programme, « template » hors des pages GitHub qui l'emploient déjà). Termes techniques admis tels quels quand c'est l'usage du métier (ex. **kerf** en découpe laser, pas « saignée »).
+- **Rédiger en enseignant** : expliquer le pourquoi avant le comment, avec des phrases construites et pédagogiques. Pas de formules lapidaires ou caricaturales (« à quatre autour d'une machine, la plupart attendent pendant qu'un seul agit »). Formulation neutre, jamais à la première personne : plusieurs intervenants peuvent encadrer un même atelier. Écrire « à présenter à l'encadrant », « l'encadrant forme les équipes », jamais « présentez-moi » ou « je ».
 - **Ne jamais utiliser le tiret cadratin `—`** dans le contenu rédigé (`_docs/`, `_workshops/`, `_ressources/`, pages racine) : ni dans le corps, ni dans le front matter, ni dans les paramètres `message=`/`content=` des includes. Remplacer par la ponctuation adaptée au sens (`:` explication, `,` apposition, `;` deux propositions liées, parenthèses pour une incise, ou deux phrases séparées).
 - Pour les titres d'étapes, le format est `## Étape 1 : Câbler l'écran` (deux-points, jamais de tiret).
+- **Listes à cocher** (`- [ ] ...`) : chaque élément commence par une majuscule et finit par un point (pas de liste à point-virgule). L'écart entre la case et le texte et la suppression de la puce en double sont assurés par `assets/css/_typography.scss` (`.task-list-item-checkbox`) : kramdown colle la case au texte, ne pas retirer cette règle. Demandé par Adrien le 2026-12-13.
 - **Piège YAML** : une valeur de front matter qui contient ` : ` doit être mise entre guillemets (`subtitle: "Niveau 2 : Accompagnée"`), sinon Jekyll lève une `YAML Exception` et la page n'est pas générée.
 
 ---
