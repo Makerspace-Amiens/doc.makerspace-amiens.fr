@@ -19,11 +19,11 @@ todo: 40
 | **Matin** | Mise en service, porte-feutre, G-code écrit à la main | La machine se déplace exactement où on le lui demande |
 | **Après-midi** | Fraisage d'une pièce en mousse, du dessin au G-code | La pièce est fraisée : la machine est maîtrisée |
 
-Lundi, l'équipe a appris de quoi sa machine est faite. Mardi, elle apprend à s'en servir. Le fraisage de l'après-midi est le **point de passage obligé** de la semaine : aucune équipe ne passe à la mission sans avoir fraisé sa pièce en mousse.
+Lundi, l'équipe a appris de quoi sa machine est faite. Mardi, elle apprend à s'en servir. Le fraisage de l'après-midi est le **point de passage obligé** de la semaine : aucune équipe ne passe à la suite sans avoir fraisé sa pièce en mousse.
 
 ## Se répartir le travail
 
-À quatre ou cinq autour d'une seule machine, la plupart attendent pendant qu'un seul agit. Le mardi est donc découpé en tâches qui avancent **en parallèle**, puis l'équipe se regroupe autour de la machine aux moments où tout le monde doit voir et comprendre.
+La fraiseuse ne peut servir qu'à une tâche à la fois, alors qu'il y a beaucoup à préparer à côté. Le mardi est donc organisé en tâches menées **en parallèle** ; l'équipe se réunit autour de la machine aux moments où chacun doit voir et comprendre ce qui se passe.
 
 Les rôles répartis lundi donnent une première idée de qui fait quoi (voir [les rôles](/workshops/machine-week/syllabus/#les-équipes-et-les-rôles)). Les tableaux ci-dessous sont une proposition : l'équipe peut l'adapter, à condition que chacun ait une tâche et que **chacun sache poser le zéro pièce** à la fin de la journée.
 
@@ -33,14 +33,14 @@ Chacun documente sa propre tâche dans le dépôt, au fil de la journée : mesur
 
 | Tâche | Proposition | Section |
 |---|---|---|
-| Vérifier les déplacements et le sens des axes | G-code et logiciel, chef de projet | [Vérifier que la machine va où on lui dit](#vérifier-que-la-machine-va-où-on-lui-dit) |
+| Vérifier les déplacements et le sens des axes | G-code et logiciel | [Vérifier les déplacements des axes](#vérifier-les-déplacements-des-axes) |
 | Modéliser et imprimer le porte-feutre | Mécanique et conception | [Fabriquer le porte-feutre](#fabriquer-le-porte-feutre) |
 | Écrire le G-code des initiales | Électronique | [Écrire son premier G-code](#écrire-son-premier-g-code) |
 | **Tous ensemble** : zéro pièce, carré à vide, puis initiales au feutre | Toute l'équipe | [Indiquer où se trouve la pièce](#indiquer-où-se-trouve-la-pièce) |
 
 La machine se pilote depuis **[UGS](https://winder.github.io/ugs_website/)** (Universal G-code Sender), le logiciel d'envoi qui transmet le G-code à la carte.
 
-### Vérifier que la machine va où on lui dit
+### Vérifier les déplacements des axes
 
 Une machine à commande numérique ne mesure rien : elle envoie un nombre d'impulsions à ses moteurs et suppose que l'axe a parcouru la bonne distance. Si ce nombre est mal réglé, tout ce qu'elle fabrique est faux, sans qu'aucun message ne le signale.
 
@@ -78,7 +78,7 @@ Quelques questions à se poser avant de dessiner :
 - que se passe-t-il si le feutre descend un peu trop bas : casse-t-il, ou peut-il reculer ?
 - combien de temps dure l'impression ? Le support doit être prêt avant la fin de la matinée.
 
-C'est un premier petit outil monté sur la machine, et un bon entraînement pour celui de la mission.
+C'est un premier petit outil monté sur la machine, et un bon entraînement pour celui de mercredi.
 
 ### Indiquer où se trouve la pièce
 
@@ -121,7 +121,7 @@ flowchart LR
 |---|---|
 | Dessiner la pièce en 3D | Mécanique et conception |
 | Préparer le chemin de la fraise dans Kiri:Moto, puis lire le G-code produit | G-code et logiciel |
-| Préparer la machine : fraise montée, mousse fixée sur le plateau | Électronique, chef de projet |
+| Préparer la machine : fraise montée, mousse fixée sur le plateau | Électronique |
 | **Tous ensemble** : vérifications, zéro pièce, essai à vide, fraisage | Toute l'équipe |
 
 Le logiciel de FAO a besoin de quelques informations pour calculer le chemin : le diamètre de la fraise, la vitesse d'avance, la profondeur enlevée à chaque passage. Ces choix sont à justifier dans le dépôt : dans la mousse, l'erreur pardonne, mais c'est le moment d'apprendre à les faire.
@@ -145,7 +145,7 @@ Pendant le fraisage : lunettes de protection, cheveux attachés, une main près 
 - [ ] Chaque membre a posé le zéro pièce au moins une fois.
 - [ ] Le G-code du carré et celui des initiales sont dans le dépôt, commentés, avec une photo du tracé.
 - [ ] La pièce en mousse est fraisée. Le dessin, le fichier Kiri:Moto, le G-code et les photos sont dans le dépôt.
-- [ ] Chaque membre a complété son journal de bord.
+- [ ] Le journal de bord de l'équipe est à jour.
 
 ---
 

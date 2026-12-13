@@ -5,8 +5,8 @@ component_toc: true
 doc_header: true
 
 title: "Mercredi : concevoir et fabriquer"
-subtitle: Choisir sa mission, dessiner son outil, écrire son programme
-description: La feuille de route du mercredi, choix de la mission et cahier des charges le matin, fabrication de l'outil et programme Python l'après-midi.
+subtitle: Choisir son sujet, concevoir l'outil, écrire le programme
+description: La feuille de route du mercredi, choix du sujet et cahier des charges le matin, fabrication de l'outil et programme Python l'après-midi.
 author: Adrien Bracq
 
 todo: 40
@@ -16,30 +16,30 @@ todo: 40
 
 | Créneau | Activité | À la fin |
 |---|---|---|
-| **Matin** | Choix de la mission, mini cahier des charges, croquis de l'outil | L'équipe sait ce que sa machine doit faire, et avec quoi |
+| **Matin** | Choix du sujet, cahier des charges simplifié, croquis de l'outil | L'équipe sait ce que sa machine doit faire, et avec quoi |
 | **Après-midi** | Dessin et fabrication de l'outil, programme Python, premiers essais au feutre | L'outil est lancé en fabrication, le programme produit du G-code |
 
-C'est la journée la plus chargée de la semaine. Jeudi et vendredi ne durent qu'une matinée chacun : ce qui n'est pas lancé ce soir aura du mal à être prêt pour la démo.
+C'est la journée la plus chargée de la semaine. Jeudi et vendredi ne durent qu'une matinée chacun : ce qui n'est pas lancé ce soir sera difficilement prêt pour la démonstration.
 
-## Matin : choisir sa mission
+## Matin : choisir son sujet
 
 ### Choisir
 
-L'équipe choisit l'une des cinq [missions](/workshops/machine-week/missions/), avec l'encadrant ; chaque équipe a une mission différente. Toutes reposent sur le même principe : la fraise est remplacée par un outil conçu par l'équipe, la machine l'amène à des endroits précis, et le G-code lui dit quoi faire une fois sur place.
+L'équipe choisit l'un des cinq [sujets](/workshops/machine-week/sujets/) avec l'encadrant ; deux équipes ne traitent pas le même. Tous reposent sur le même principe : la fraise est remplacée par un outil conçu par l'équipe, la machine l'amène à des positions précises, et le G-code indique ce qu'il doit faire à chacune d'elles.
 
-Pour choisir, l'équipe a tout intérêt à se demander ce qu'elle est capable de finir en une journée et demie, plutôt que ce qui serait le plus impressionnant. Une mission simple qui marche vaut mieux qu'une mission ambitieuse à moitié montée.
+Le bon critère de choix est ce que l'équipe peut mener à terme en une journée et demie, pas ce qui impressionnerait le plus. Un sujet simple qui fonctionne vaut mieux qu'un sujet ambitieux resté inachevé.
 
-### Écrire le mini cahier des charges
+### Rédiger le cahier des charges
 
-Une page suffit. Elle répond à quelques questions, avec des chiffres chaque fois que c'est possible :
+Une page suffit. Elle répond à quelques questions, chiffres à l'appui chaque fois que c'est possible :
 
 - que doit faire la machine, exactement ?
 - à combien d'endroits, et comment ces endroits sont-ils disposés ?
 - avec quelle précision ?
 - dans quel ordre, avec quelles pauses ?
-- comment savoir, vendredi, que la mission est réussie ?
+- à quoi verra-t-on, vendredi, que le résultat est atteint ?
 
-La dernière question est la plus importante : elle donne le critère de réussite de la démo. Le cahier des charges doit aussi tenir compte des limites de la machine (voir [la machine et ses limites](/workshops/machine-week/syllabus/#la-machine-et-ses-limites)) : 40 mm de course en Z, une surface de 30 × 18 cm, aucune fin de course.
+La dernière question est la plus importante : elle fixe le critère de réussite de la démonstration. Le cahier des charges doit aussi tenir compte des limites de la machine (voir [la machine et ses limites](/workshops/machine-week/syllabus/#la-machine-et-ses-limites)) : 40 mm de course en Z, une surface de 30 × 18 cm, aucune fin de course.
 
 ### Esquisser l'outil
 
@@ -52,14 +52,14 @@ Avant de dessiner en 3D, quelques croquis à la main permettent de comparer plus
 
 ### Se répartir le travail
 
-Une fois la mission et l'outil choisis, l'équipe se sépare jusqu'au soir :
+Une fois le sujet et l'outil choisis, l'équipe se répartit le travail jusqu'au soir :
 
 | Tâche | Proposition | Section |
 |---|---|---|
 | Dessiner l'outil en 3D et lancer sa fabrication | Mécanique et conception | [Dessiner et fabriquer l'outil](#dessiner-et-fabriquer-loutil) |
 | Choisir l'actionneur, vérifier sa tension et son courant, souder sa diode | Électronique | [Prévoir la commande de l'outil](#prévoir-la-commande-de-loutil) |
 | Écrire le programme Python qui produit le G-code | G-code et logiciel | [Écrire le programme](#écrire-le-programme) |
-| Planning jusqu'à vendredi, liste du matériel, points d'équipe | Chef de projet | |
+| Planning jusqu'à vendredi, liste du matériel | Toute l'équipe | |
 | **Tous ensemble** : essai du programme au feutre | Toute l'équipe | [Essayer au feutre](#essayer-au-feutre) |
 
 Chacun documente sa tâche dans le dépôt au fil de la journée : le cahier des charges et les croquis pour tous, les fichiers 3D, les caractéristiques de l'actionneur et ses mesures, le programme commenté.
@@ -68,7 +68,7 @@ Chacun documente sa tâche dans le dépôt au fil de la journée : le cahier des
 
 ### Dessiner et fabriquer l'outil
 
-Le dessin 3D part du croquis retenu le matin. Quelques conseils pour ne pas perdre la soirée :
+Le dessin 3D part du croquis retenu le matin. Quelques conseils pour ne pas perdre de temps :
 
 - dessiner d'abord la fixation sur l'axe Z, puisque le porte-feutre de mardi a déjà résolu ce problème ;
 - garder des pièces petites et simples : une impression de deux heures ratée à 17 h ne se relance pas ;
@@ -79,7 +79,7 @@ L'outil doit être en fabrication avant la fin de la journée.
 
 ### Prévoir la commande de l'outil
 
-Si l'outil a besoin d'être mis en marche puis arrêté (une pompe, une pompe à vide avec une ventouse, un petit moteur, un électroaimant...), il se commande depuis le G-code par la **sortie actionneur** de la machine.
+Si l'outil doit être mis en marche puis arrêté (pompe, pompe à vide avec ventouse, petit moteur, électroaimant...), il se commande depuis le G-code par la **sortie actionneur** de la machine.
 
 Cette sortie est préparée à l'avance par l'encadrant sur chaque fraiseuse : un connecteur qui délivre du **12 V** quand le G-code envoie `M3 S1000`, et plus rien après `M5`. L'outil s'y branche directement, sans toucher à la carte de commande.
 
@@ -98,26 +98,26 @@ Ce que l'équipe doit vérifier pour son actionneur :
 
 {% include message.html title="Uniquement sur la sortie actionneur" message="Rien ne se branche directement sur la carte de commande : un mauvais branchement la détruit, et la machine est alors perdue pour la semaine. Brancher et débrancher l'outil machine hors tension, et faire vérifier la diode et le courant par l'encadrant avant le premier essai." status="is-danger" icon="fas fa-bolt" %}
 
-![Multimètre en train de mesurer un circuit monté sur une breadboard](multimetre-breadboard.jpg){: style="max-width: 480px; display: block; margin: 0 auto;"}
+![Multimètre mesurant un circuit monté sur une plaque d'essai](multimetre-breadboard.jpg){: style="max-width: 480px; display: block; margin: 0 auto;"}
 *Mesurer le courant de l'actionneur au multimètre avant de le brancher sur la machine.*
 {: .has-text-centered .is-size-7 }
 
 Deux remarques sur la commande :
 
-- la broche de la fraiseuse obéit elle aussi à `M3` / `M5` : elle reste débranchée tant que l'outil de la mission est monté ;
+- la broche de la fraiseuse obéit elle aussi à `M3` / `M5` : elle reste débranchée tant que l'outil de l'équipe est monté ;
 - la sortie est soit en marche, soit à l'arrêt. Pour doser (une quantité d'eau, une durée d'aspiration), jouer sur la durée de la pause `G4` plutôt que sur la valeur de `S`.
 
 Une ventouse reliée à une pompe à vide permet de prendre et de déposer des objets. Attention : quand la pompe s'arrête, le vide peut tenir dans le tuyau et l'objet ne tombe pas. Prévoir une petite fuite (un trou fin dans le support de la ventouse) et vérifier au premier essai que l'objet se lâche bien.
 
 Un outil passif (une pointe, un tampon, un poinçon) n'a besoin d'aucune commande : c'est la descente en Z qui fait le travail.
 
-Pour la mission [Mesurer une surface](/workshops/machine-week/missions/#mesurer-une-surface), le micro-interrupteur se branche sur l'**entrée de mesure**, préparée elle aussi par l'encadrant. Il n'a besoin d'aucune alimentation.
+Pour le sujet [Mesurer une surface](/workshops/machine-week/sujets/#mesurer-une-surface), le micro-interrupteur se branche sur l'**entrée de mesure**, préparée elle aussi par l'encadrant. Il n'a besoin d'aucune alimentation.
 
 ### Écrire le programme
 
-Une mission qui agit en vingt points demanderait des centaines de lignes de G-code écrites à la main, avec autant d'occasions de se tromper. Le programme Python les écrit à la place de l'équipe.
+Une tâche qui agit en vingt points demanderait des centaines de lignes de G-code écrites à la main, avec autant d'occasions de se tromper. Le programme Python les écrit à la place de l'équipe.
 
-Pour chaque point, le G-code répète presque toujours le même motif :
+Pour chaque point, le G-code répète presque toujours la même séquence :
 
 ```text
 G0 Z5            ; monter au-dessus de la zone de travail
@@ -129,7 +129,7 @@ M5               ; arrêter l'outil
 G0 Z5            ; remonter
 ```
 
-Le programme n'a donc que trois choses à faire : écrire un en-tête, répéter ce motif pour chaque point de la mission, écrire une fin. Les points peuvent être calculés (une grille de 4 × 5, par exemple) ou lus dans un fichier.
+Le programme n'a donc que trois choses à faire : écrire un en-tête, répéter cette séquence pour chaque point, écrire une fin. Les points peuvent être calculés (une grille de 4 × 5, par exemple) ou lus dans un fichier.
 
 Vu de dessus, un programme qui agit sur une grille de points peut les parcourir ligne par ligne, en revenant chaque fois au début, ou en serpentin, en changeant de sens à chaque ligne. Le serpentin évite les longs retours à vide :
 
@@ -156,7 +156,7 @@ flowchart LR
   B --> C[Fichier G-code]
   C --> D[NC Viewer<br>contrôle du trajet]
   D --> E[Essai au feutre]
-  E --> F[Mission]
+  E --> F[Passage<br>avec l'outil]
   D -. erreur .-> B
   E -. erreur .-> B
 ```
@@ -169,14 +169,14 @@ Avant que l'outil soit prêt, le programme peut déjà être essayé avec le por
 
 ## Avant de partir
 
-- [ ] Le mini cahier des charges est dans le dépôt, avec le critère de réussite de la démo.
+- [ ] Le cahier des charges est dans le dépôt, avec le critère de réussite de la démonstration.
 - [ ] L'outil est dessiné et sa fabrication est lancée.
 - [ ] L'actionneur, s'il y en a un, est choisi : 12 V, courant mesuré, diode en place.
 - [ ] Le programme produit un G-code complet, relu et essayé au feutre.
 - [ ] Le planning de jeudi matin est prêt : qui fait quoi dès l'arrivée.
-- [ ] Chaque membre a complété son journal de bord.
+- [ ] Le journal de bord de l'équipe est à jour.
 
 ---
 
-Photo : multimètre sur une breadboard, [Zeroping](https://commons.wikimedia.org/wiki/File:Multimeter_probes_on_breadboard.jpg), CC BY 4.0.
+Photo : multimètre sur une plaque d'essai, [Zeroping](https://commons.wikimedia.org/wiki/File:Multimeter_probes_on_breadboard.jpg), CC BY 4.0.
 {: .is-size-7 .has-text-grey }

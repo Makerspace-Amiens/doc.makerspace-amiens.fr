@@ -36,7 +36,32 @@ de la machine pour une mission (outil sur l'axe Z piloté par
   mesuré). À préparer avant la semaine : 5 modules, connecteurs, courant
   max à annoncer aux étudiants.
 - `missions.md` : fait (2026-12-08), cinq fiches.
-- `jours/lundi.md` à `jours/vendredi.md` : faits (2026-12-08). Mercredi, jeudi et vendredi
+- **Restructuration (2026-12-13)**, demandée par Adrien : les pages
+  `jours/*` mélangeaient tout, inutilisables en séance. Désormais, par jour :
+  un deck `slides/<jour>.md` projeté en ouverture, puis des pages d'activité
+  courtes dans `<jour>/`, enchaînées dans `tutorials:`, et une section
+  `special_sections` par jour sur l'accueil. Lundi fait :
+  - matin, en binôme : `positionnement-impression-3d` (équerre à nervure
+    30 × 25 × 25, trous dans deux directions, lamages ; plan SVG généré par
+    script, trois vues et perspective ; choix d'orientation à justifier) et
+    `positionnement-decoupe-laser` (assemblage à mi-bois ajusté au kerf). Non noté, sert à composer les
+    équipes. Formations sécurité supposées acquises (décision Adrien) ;
+  - après-midi : `equipe-et-roles`, puis `creer-repo-template`,
+    `publier-son-site`, `syntaxe-markdown`, `installation-vscode`,
+    `git-github-desktop-vscode`, `journal-de-bord` (`?project=machine-week`),
+    puis `auditer-la-machine`.
+  - Les « formations express » et la visite du lundi ont disparu.
+  - Hypothèse à confirmer : l'encadrant compose les équipes à partir des binômes.
+  - Reste : mardi à vendredi à découper de la même façon (`jours/lundi.md` supprimé).
+  - Vocabulaire (Adrien, 2026-12-13) : plus de « mission » ni de « défi »
+    (ton adulte) ; `missions.md` renommé `sujets.md`. Projet, sujet, tâche,
+    démonstration. « Kerf » et non « saignée ». Chasser les anglicismes.
+  - Rôles (Adrien, 2026-12-13) : uniquement techniques (mécanique et
+    conception, électronique, G-code et logiciel), à plusieurs par rôle si
+    besoin. Pas de chef de projet : l'organisation est l'affaire de tous.
+  - Journal de bord (Adrien, 2026-12-13) : un seul journal par équipe
+    (dossier `docs/journal/etudiant-1` renommé `equipe`), pas un par personne.
+- `jours/mardi.md` à `jours/vendredi.md` : faits (2026-12-08). Mercredi, jeudi et vendredi
   écrits pendant une réunion de l'utilisateur : à relire avec lui.
 - Illustrations : photos Commons (pied à coulisse CC BY-SA 3.0, multimètre CC BY 4.0),
   photo de la carte réutilisée depuis la fiche VEVOR, schémas Mermaid, SVG du serpentin.
@@ -140,8 +165,7 @@ Faits (2026-12-07) :
 - [ ] Outil d'IA autorisé (assistant du site, autre ?).
 - [ ] Durée de la présentation orale du vendredi, et qui est invité
       à la démo publique.
-- [ ] Photo réelle et libre pour `hero.jpg` (aucune image pour l'instant,
-      les champs `image` / `project_image` sont absents).
+- [x] Photo `hero.jpg` : 3018 Pro de Peter Metz (Flickr, CC BY-NC-SA 2.0), 2026-12-13.
 
 ### Machine : constaté sur photos (2026-12-07)
 

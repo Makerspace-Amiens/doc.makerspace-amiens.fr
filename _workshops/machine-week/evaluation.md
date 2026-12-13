@@ -6,7 +6,7 @@ doc_header: true
 
 title: Évaluation de l'atelier
 subtitle: Sept compétences, quatre niveaux
-description: La grille d'évaluation par compétences de l'atelier Machine Week, de la prise en main de la machine à la démo de la mission.
+description: La grille d'évaluation par compétences de l'atelier Machine Week, de la prise en main de la machine à la démonstration finale.
 author: Adrien Bracq
 
 todo: 60
@@ -14,7 +14,7 @@ todo: 60
 
 ## Principe
 
-L'atelier est évalué **par compétences**. Pour chacune, l'encadrant situe l'équipe sur quatre niveaux, à partir de ce qu'il a observé pendant la semaine, du dépôt GitHub et de la démo du vendredi.
+L'atelier est évalué **par compétences**. Pour chacune, l'encadrant situe l'équipe sur quatre niveaux, à partir de ce qu'il a observé pendant la semaine, du dépôt GitHub et de la démonstration du vendredi.
 
 | Niveau | Signification |
 |---|---|
@@ -27,7 +27,7 @@ Le niveau **Acquis** est la cible. Le niveau Expert valorise ce qui va plus loin
 
 Toutes les compétences ont le même poids, et l'évaluation est **collective** : chaque membre de l'équipe reçoit les mêmes niveaux. C'est pourquoi plusieurs critères demandent que chacun sache expliquer le travail des autres.
 
-Les cinq [missions](/workshops/machine-week/missions/) n'ont pas la même difficulté, et ce n'est pas la difficulté de la mission qui est évaluée. Une mission simple, menée jusqu'au bout et mesurée, peut atteindre le niveau Expert ; une mission ambitieuse qui ne fonctionne pas le vendredi, non.
+Les cinq [sujets](/workshops/machine-week/sujets/) n'ont pas la même difficulté, et ce n'est pas cette difficulté qui est évaluée. Un sujet simple, mené jusqu'au bout et mesuré, peut atteindre le niveau Expert ; un sujet ambitieux qui ne fonctionne pas le vendredi, non.
 
 ## La grille
 
@@ -64,19 +64,19 @@ Les compétences suivent l'ordre de la semaine : C1 et C2 se jouent lundi et mar
 
 | Niveau | Critères observables |
 |---|---|
-| 1 | Pas de programme, ou G-code écrit à la main pour la mission |
+| 1 | Pas de programme, ou G-code de la tâche écrit à la main |
 | 2 | Le programme produit un G-code incomplet ou faux, ou l'équipe ne sait pas expliquer ce qu'il fait |
-| 3 | Le programme produit un G-code complet (en-tête, motif répété pour chaque point, fin), vérifié dans un visualiseur et essayé au feutre avant la mission. Chaque membre de l'équipe sait en expliquer chaque ligne. L'usage de l'IA est indiqué dans le dépôt |
-| 4 | Programme paramétrable (nombre de points, dimensions, durées réglables sans toucher au code), ordre des déplacements optimisé, ou fonction propre à la mission poussée plus loin (stratégie de jeu, carte du relief, tri des points...) |
+| 3 | Le programme produit un G-code complet (en-tête, motif répété pour chaque point, fin), vérifié dans un visualiseur et essayé au feutre avant le premier passage avec l'outil. Chaque membre de l'équipe sait en expliquer chaque ligne. L'usage de l'IA est indiqué dans le dépôt |
+| 4 | Programme paramétrable (nombre de points, dimensions, durées réglables sans toucher au code), ordre des déplacements optimisé, ou fonction propre au sujet approfondie (stratégie de jeu, carte du relief, tri des points...) |
 
-### C5. Démo de la mission
+### C5. Démonstration
 
 | Niveau | Critères observables |
 |---|---|
-| 1 | Pas de démo, ou machine qui ne bouge pas |
-| 2 | Démo partielle : l'outil ou le programme fonctionne, pas les deux ensemble |
-| 3 | La mission s'exécute de bout en bout depuis le G-code généré. Le critère de réussite du cahier des charges est mesuré pendant la démo. La présentation orale explique clairement le fonctionnement et les limites de la mission |
-| 4 | Mission fiable sur plusieurs passages, résultat mesuré et comparé au cahier des charges, écarts expliqués |
+| 1 | Pas de démonstration, ou machine qui ne bouge pas |
+| 2 | Démonstration partielle : l'outil ou le programme fonctionne, pas les deux ensemble |
+| 3 | La tâche s'exécute de bout en bout depuis le G-code généré. Le critère de réussite du cahier des charges est mesuré pendant la démonstration. La présentation orale explique clairement le fonctionnement et les limites de la solution |
+| 4 | Fonctionnement fiable sur plusieurs exécutions, résultat mesuré et comparé au cahier des charges, écarts expliqués |
 
 ### C6. Documentation
 
@@ -84,7 +84,7 @@ Les compétences suivent l'ordre de la semaine : C1 et C2 se jouent lundi et mar
 |---|---|
 | 1 | Dépôt vide ou quasi vide |
 | 2 | Livrables présents mais incomplets, ou incompréhensibles sans explication orale ; documentation écrite par une partie de l'équipe seulement |
-| 3 | Tous les livrables présents (voir [ce qu'il faut rendre](/workshops/machine-week/syllabus/#ce-quil-faut-rendre)), pages structurées, photos légendées. Chaque membre a documenté sa propre partie et tenu son journal de bord. Une autre équipe pourrait reproduire la mise en service et la mission |
+| 3 | Tous les livrables présents (voir [ce qu'il faut rendre](/workshops/machine-week/syllabus/#ce-quil-faut-rendre)), pages structurées, photos légendées. Chaque membre a documenté sa propre partie, le journal de bord de l'équipe est tenu à chaque séance. Une autre équipe pourrait reproduire la mise en service et le projet |
 | 4 | Documentation directement réutilisable par la promo suivante, choix techniques tracés avec leurs alternatives, essais ratés expliqués |
 
 ### C7. Travail d'équipe
@@ -96,6 +96,6 @@ Les compétences suivent l'ordre de la semaine : C1 et C2 se jouent lundi et mar
 | 3 | Rôles clairs et tenus, tâches menées en parallèle, chacun contribue et sait expliquer le travail des autres |
 | 4 | Rotation des rôles assumée, entraide avec les autres équipes |
 
-## Avant la démo
+## Avant la démonstration
 
 Relire la grille en équipe à la fin du jeudi matin : chaque critère du niveau **Acquis** doit pouvoir se montrer, dans le dépôt ou sur la machine. Ce qui manque devient la liste de travail du vendredi.
