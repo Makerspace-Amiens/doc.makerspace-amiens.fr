@@ -271,6 +271,8 @@ Les étudiants de I2 ont dupliqué le template le 2026-09-25 (commit `f258512`).
 
 ## Atelier `machine-week` : structure par jour
 
+**Avant de reprendre cet atelier**, lire la section « À lire en premier : décisions du 2026-12-13 » de `_workshops/machine-week/notes.md`.
+
 Depuis le 2026-12-13, chaque jour a **un deck** (`slides/<jour>.md`, projeté en ouverture de journée et consultable par les étudiants) et **une suite de pages d'activité courtes** dans `<jour>/` (objectif, étapes `step-tuto`, critères de validation). Sur `index.md`, une section `special_sections` par jour liste le deck puis les activités dans l'ordre ; les mêmes activités sont enchaînées dans `tutorials:` (barre de progression, Précédent / Suivant). Les pages de Méthodologie (`creer-repo-template`, `publier-son-site`, `journal-de-bord`) y figurent aussi, liées avec `?project=machine-week`. Lundi est fait ; mardi à vendredi sont encore les anciennes feuilles de route `jours/<jour>.md`, à découper de la même façon. Vocabulaire : les cinq propositions sont des **sujets** (`sujets.md`), le travail de l'équipe est son **projet**, ce qu'exécute la machine est la **tâche**, et vendredi a lieu la **démonstration** (jamais « mission » ni « démo »). Les rôles d'équipe sont **uniquement techniques** (mécanique et conception, électronique, G-code et logiciel, à plusieurs par rôle) : pas de chef de projet. Le journal de bord est **commun à l'équipe**, pas individuel.
 
 ---

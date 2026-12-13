@@ -3,7 +3,86 @@
 > Fichier de suivi interne, **pas une page du site** (exclu du build via
 > `_config.yml`). Sert à reprendre le travail d'une session à l'autre.
 
-Dernière mise à jour : 2026-12-08.
+Dernière mise à jour : 2026-12-13.
+
+## À lire en premier : décisions du 2026-12-13
+
+Session de travail avec Adrien, la veille du lundi de l'atelier. Ces
+décisions priment sur tout ce qui suit dans ce fichier.
+
+### Structure de l'atelier
+
+- **Par jour** : un deck `slides/<jour>.md`, projeté en ouverture de
+  journée et consultable par les étudiants, puis une suite de **pages
+  d'activité courtes** dans `<jour>/` (objectif, étapes `step-tuto`
+  illustrées, critères de validation). Sur `index.md`, une section
+  `special_sections` par jour (le deck d'abord, puis les activités dans
+  l'ordre) ; les mêmes activités sont enchaînées dans `tutorials:` pour la
+  barre de progression. Liens vers des pages partagées avec
+  `?project=machine-week`.
+- **Lundi est fait.** Mardi à vendredi sont encore les anciennes feuilles
+  de route `jours/<jour>.md` (vocabulaire déjà corrigé) : **prochaine
+  tâche**, les découper de la même façon.
+
+### Lundi
+
+- **Matin (3 h), en binôme** : deux exercices de **positionnement**, non
+  notés, qui servent à l'encadrant à composer les équipes. Formations
+  sécurité supposées acquises (pas de visite ni de formations express).
+  - `positionnement-impression-3d` : **équerre à nervure** 30 × 25 × 25,
+    épaisseur 3, 4 trous Ø 4,5 dans deux directions, 2 lamages Ø 8. Pièce
+    choisie parce qu'elle ne se fait pas en découpe à plat (Adrien a refusé
+    une plaquette). Orientation d'impression à justifier, cotes contrôlées
+    au pied à coulisse. Plan SVG généré par script (pas de CAO sur le poste).
+  - `positionnement-decoupe-laser` : plaque 80 × 50 à fente, deux
+    exemplaires assemblés à mi-bois, fente ajustée au **kerf** mesuré.
+  - Étapes illustrées avec les photos des tutoriels liés ; les mesures
+    renvoient au simulateur de vernier et au concept précision/justesse.
+- **Après-midi** : `equipe-et-roles`, puis créer le dépôt, le publier,
+  Markdown, installer VS Code, Git et GitHub avec VS Code, journal de bord
+  (tutoriels de Méthodologie), puis `auditer-la-machine`.
+
+### Équipe
+
+- **Rôles uniquement techniques** : mécanique et conception, électronique,
+  G-code et logiciel, à plusieurs par rôle si besoin. **Pas de chef de
+  projet** (les étudiants ne savent pas tenir ce rôle) : le planning et
+  l'organisation sont l'affaire de toute l'équipe.
+- **Un seul journal de bord par équipe** (pas le temps d'en tenir un par
+  personne) : dossier `docs/journal/etudiant-1` renommé `equipe`.
+
+### Rédaction (règles aussi dans `CLAUDE.md` et les skills)
+
+- Public d'élèves ingénieurs : **ton adulte**, rien d'enfantin. Jamais
+  « défi », « mission », « démo ». Vocabulaire : les cinq **sujets**
+  (`sujets.md`, ex-`missions.md`), le **projet** de l'équipe, la **tâche**
+  exécutée par la machine, la **démonstration** du vendredi.
+- **Écrire en français, pas traduire de l'anglais** : relire chaque phrase
+  pour chasser les calques. Garder les termes du métier (« kerf », et non
+  « saignée », inconnu en découpe laser).
+- **Rédiger en enseignant** : expliquer le pourquoi, phrases construites,
+  jamais de formule lapidaire ni de liste de mots sans verbe (« fonctionne,
+  douteux, manquant » a été refusé).
+- **Formulation neutre**, jamais « je » ni « présentez-moi » : plusieurs
+  intervenants possibles. Écrire « à présenter à l'encadrant ».
+- **Listes à cocher** : majuscule au début, point à la fin. L'écart entre
+  la case et le texte est réglé dans `assets/css/_typography.scss`.
+
+### Image
+
+- `hero.jpg` : 3018 Pro de Peter Metz (Flickr, CC BY-NC-SA 2.0), crédit
+  en bas de `index.md`.
+
+### Hypothèses à confirmer avec Adrien
+
+- L'encadrant compose les équipes à partir des binômes du matin.
+- Le matériau de découpe laser est fourni ; durée d'impression de
+  l'équerre estimée à 20 à 25 min.
+
+### Poste de travail
+
+- Si `make serve` échoue (« command not found: jekyll ») :
+  `bundle config set --local path vendor/bundle` puis `bundle install`.
 
 ## Objectif
 
