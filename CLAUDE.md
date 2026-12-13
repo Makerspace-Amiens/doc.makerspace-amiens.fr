@@ -127,6 +127,13 @@ ressources:
 ---
 ```
 
+Options d'affichage (facultatives) :
+
+- `special_sections[].numbered: true` : la section s'affiche en liste d'étapes numérotées (1, 2, 3…) au lieu de cartes ; un deck (`layout: slides`) y apparaît en tête avec une icône, sans numéro. La numérotation continue d'une section numérotée à la suivante (lundi 1 à 10, mardi 11 à 17), comme la barre de progression des pages. Sert aux ateliers découpés par jour.
+- `hide_tutorials: true` : masque le bloc « Tutoriels » de l'accueil quand les étapes sont déjà listées dans les `special_sections`. La liste `tutorials:` reste nécessaire : elle porte la barre de progression et le précédent / suivant dans les pages.
+- `start_url:` : cible du bouton « Commencer » (par défaut, le premier élément de `tutorials:`).
+- `durations:` : durée de chaque étape **dans cet atelier**, en minutes (`<url>: 20`). Prime sur le `time:` (heures) de la page, qu'on ne modifie pas quand la page est partagée avec d'autres ateliers. Affichée en « 20 min », « 1 h 20 » sur l'accueil, dans le total et dans la bannière de progression (include `duration.html`).
+
 Toutes les listes acceptent des URLs internes d'autres collections (cross-referencing autorisé). Le layout `project-home` cherche les pages dans `site.docs | concat: site.workshops | concat: site.ressources` (une page de `_ressources/` peut donc figurer dans `ressources:`) — l'URL doit correspondre exactement au `url` généré par Jekyll (tester avec trailing slash).
 
 ### Page partagée entre plusieurs ateliers
@@ -273,7 +280,7 @@ Les étudiants de I2 ont dupliqué le template le 2026-09-25 (commit `f258512`).
 
 **Avant de reprendre cet atelier**, lire la section « À lire en premier : décisions du 2026-12-13 » de `_workshops/machine-week/notes.md`.
 
-Depuis le 2026-12-13, chaque jour a **un deck** (`slides/<jour>.md`, projeté en ouverture de journée et consultable par les étudiants) et **une suite de pages d'activité courtes** dans `<jour>/` (objectif, étapes `step-tuto`, critères de validation). Sur `index.md`, une section `special_sections` par jour liste le deck puis les activités dans l'ordre ; les mêmes activités sont enchaînées dans `tutorials:` (barre de progression, Précédent / Suivant). Les pages de Méthodologie (`creer-repo-template`, `publier-son-site`, `journal-de-bord`) y figurent aussi, liées avec `?project=machine-week`. Lundi est fait ; mardi à vendredi sont encore les anciennes feuilles de route `jours/<jour>.md`, à découper de la même façon. Vocabulaire : les cinq propositions sont des **sujets** (`sujets.md`), le travail de l'équipe est son **projet**, ce qu'exécute la machine est la **tâche**, et vendredi a lieu la **démonstration** (jamais « mission » ni « démo »). Les rôles d'équipe sont **uniquement techniques** (mécanique et conception, électronique, G-code et logiciel, à plusieurs par rôle) : pas de chef de projet. Le journal de bord est **commun à l'équipe**, pas individuel.
+Depuis le 2026-12-13, chaque jour a **un deck** (`slides/<jour>.md`, projeté en ouverture de journée et consultable par les étudiants) et **une suite de pages d'activité courtes** dans `<jour>/` (objectif, étapes `step-tuto`, critères de validation). Sur `index.md`, une section `special_sections` par jour liste le deck puis les activités dans l'ordre ; les mêmes activités sont enchaînées dans `tutorials:` (barre de progression, Précédent / Suivant). Les pages de Méthodologie (`creer-repo-template`, `publier-son-site`, `journal-de-bord`) y figurent aussi, liées avec `?project=machine-week`. Toute la semaine est découpée (les anciennes `jours/<jour>.md` sont supprimées) : lundi (étapes 1 à 10), mardi (11 à 17), mercredi (18 à 24), puis jeudi et vendredi, deux matinées de 3 h, réunis dans une seule section, un seul deck et un dossier `jeudi-vendredi/` (25 à 29). Une page par tâche ; quand des tâches se mènent en parallèle, le rôle proposé est en sous-titre et le parallélisme est signalé dans la page, le deck et la description de la section. Durées par étape dans `durations:` de `index.md`. Vocabulaire : les cinq propositions sont des **sujets** (`sujets.md`), le travail de l'équipe est son **projet**, ce qu'exécute la machine est la **tâche**, et vendredi a lieu la **démonstration** (jamais « mission » ni « démo »). Les rôles d'équipe sont **uniquement techniques** (mécanique et conception, électronique, G-code et logiciel, à plusieurs par rôle) : pas de chef de projet. Le journal de bord est **commun à l'équipe**, pas individuel.
 
 ---
 

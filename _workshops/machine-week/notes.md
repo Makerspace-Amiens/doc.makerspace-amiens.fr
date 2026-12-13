@@ -20,9 +20,88 @@ décisions priment sur tout ce qui suit dans ce fichier.
   l'ordre) ; les mêmes activités sont enchaînées dans `tutorials:` pour la
   barre de progression. Liens vers des pages partagées avec
   `?project=machine-week`.
-- **Lundi est fait.** Mardi à vendredi sont encore les anciennes feuilles
-  de route `jours/<jour>.md` (vocabulaire déjà corrigé) : **prochaine
-  tâche**, les découper de la même façon.
+- **Toute la semaine est découpée** (2026-12-13) ; les anciennes pages
+  `jours/` sont supprimées. Jeudi et vendredi (deux matinées de 3 h) sont
+  réunis, à la demande d'Adrien, dans une section, un deck
+  `slides/jeudi-vendredi.md` et un dossier `jeudi-vendredi/` :
+  25 monter l'outil (45 min), 26 essais progressifs (1 h 30),
+  27 préparer la démonstration (45 min, « Avant de partir » du jeudi),
+  28 démonstration (1 h 30), 29 finir le dépôt et ranger (1 h 30,
+  « Avant de partir » du vendredi). Durées **à valider**.
+- Essai à vide du fraisage aligné sur la règle de sécurité du syllabus
+  (broche débranchée, fraise immobile), broche rebranchée pour fraiser.
+- **Prochaine tâche** : relecture d'ensemble avec Adrien (durées, points
+  à confirmer ci-dessous), puis commit.
+- Guides pratiques de l'atelier (`how_to_guides:`, Adrien 2026-12-13) :
+  profilé 20-20, visserie, inserts, règles de conception et dépannage en
+  impression 3D, conflits Git.
+
+### Présentation de l'accueil (2026-12-13, Adrien)
+
+- Plus de bloc « Tutoriels » (`hide_tutorials: true`) : il répétait la
+  section du jour. Chaque jour est une `special_section` en
+  `numbered: true` : le deck en tête (icône), puis les étapes 1, 2, 3…
+  à valider dans l'ordre. « Commencer » mène aux slides du lundi
+  (`start_url`). `tutorials:` garde toute la semaine dans l'ordre pour la
+  navigation dans les pages (la bannière compte sur la semaine entière :
+  à revoir quand mardi sera ajouté, les numéros ne repartiront pas à 1).
+
+### Durées (2026-12-13, Adrien)
+
+- Une seule progression pour toute la semaine (décidé) : la numérotation
+  continue d'un jour à l'autre sur l'accueil (lundi 1 à 10, mardi 11 à
+  17), comme dans la bannière des pages et dans les decks.
+- Durées en minutes dans `durations:` de `index.md` (lecture et
+  réalisation ; le temps de lecture seul fait 2 à 10 min par page) :
+  positionnements 1 h chacun, équipe 30 min, dépôt 30 min, publier,
+  Markdown, VS Code, Git, journal 20 min chacun, audit 2 h. Total lundi
+  6 h 40. Le `time:` des pages partagées (Méthodologie, docs) reste
+  inchangé.
+
+### Deck du lundi (2026-12-13, Adrien)
+
+- Le deck ouvre sur l'atelier : familles de machines, but de la semaine,
+  machine, sujets, programme, objectifs, évaluation, livrables, règles.
+  Puis « Lundi : faire le point » et le déroulé de la journée, étapes
+  numérotées comme sur l'accueil. Titre du deck : « Machine Week ».
+
+### Mercredi (2026-12-13)
+
+- Même découpage par tâche que mardi : 18 choisir son sujet (30 min),
+  19 cahier des charges (1 h), 20 esquisser l'outil et se répartir le
+  travail (1 h), toute l'équipe ; puis en parallèle 21 fabriquer l'outil
+  (2 h 30), 22 commander l'outil (1 h 30), 23 programme Python (2 h 30) ;
+  24 essai au feutre, toute l'équipe (30 min), avec « Avant de partir ».
+  Durées proposées par Claude, **à valider**.
+- Nouveau : un point de départ Python (`grille.py`, grille en serpentin,
+  paramètre `AVEC_OUTIL` pour l'essai au feutre), testé : 20 points,
+  124 lignes de G-code. Mesure du courant de pompe aussi tuyau bouché.
+- `jours/mercredi.md` supprimé ; photo du multimètre déplacée dans
+  `mercredi/commander-outil/` ; liens de `sujets.md` et `syllabus.md`
+  mis à jour.
+- À confirmer : courant maximal de la sortie actionneur (renvoyé à
+  l'encadrant dans la page), alimentation de laboratoire 12 V disponible.
+
+### Mardi (2026-12-13, Adrien)
+
+- Une page par tâche (choix d'Adrien), le rôle proposé en sous-titre, le
+  parallélisme signalé dans les pages, le deck et la description de la
+  section : 11 mise en service (1 h 30), 12 porte-feutre (1 h 30),
+  13 premier G-code (1 h), 14 zéro pièce et tracé au feutre, toute
+  l'équipe (45 min), 15 dessiner la pièce (45 min), 16 Kiri:Moto (1 h),
+  17 fraisage, toute l'équipe (1 h 30), avec « Avant de partir ». Durées
+  proposées par Claude, **à valider**. Le total du hero additionne les
+  tâches parallèles (~14 h 40) : il surestime la durée réelle.
+- Ajouts par rapport à l'ancienne page : supprimer `M3`/`M5` **et
+  `G92 X0 Y0 Z0`** du carré pour le tracé au feutre ; poser le zéro là
+  où Kiri:Moto place l'origine ; essai à vide outil relevé de la
+  profondeur de la pièce + 5 mm ; feutre monté coulissant conseillé.
+- `jours/mardi.md` supprimé, photo du pied à coulisse déplacée dans
+  `mardi/mettre-en-service/`.
+- À confirmer : mousse et fraises fournies (dimensions du brut, diamètre,
+  longueur coupante), valeurs de départ des paramètres de coupe (non
+  données dans les pages), noms exacts des menus de Kiri:Moto (pages
+  rédigées sans les citer).
 
 ### Lundi
 
@@ -34,8 +113,13 @@ décisions priment sur tout ce qui suit dans ce fichier.
     choisie parce qu'elle ne se fait pas en découpe à plat (Adrien a refusé
     une plaquette). Orientation d'impression à justifier, cotes contrôlées
     au pied à coulisse. Plan SVG généré par script (pas de CAO sur le poste).
-  - `positionnement-decoupe-laser` : plaque 80 × 50 à fente, deux
-    exemplaires assemblés à mi-bois, fente ajustée au **kerf** mesuré.
+  - `positionnement-decoupe-laser` : **équerre en T fixée sur un profilé
+    20-20** (Adrien, 2026-12-13, remplace la croix à mi-bois) : semelle
+    80 × 20, deux trous Ø 5,5 à 60 mm d'entraxe sur l'axe de la rainure,
+    mortaise 40 × e ajustée au **kerf** ; plaque 46 × 40 à tenon, trou
+    Ø 10, gravure. Vis M5 × 8 et écrous marteau. Méthode dans le guide
+    `/docs/how-to-guides/fixer-sur-profile-alu/` (FR et EN), réutilisable
+    mercredi pour fixer l'outil.
   - Étapes illustrées avec les photos des tutoriels liés ; les mesures
     renvoient au simulateur de vernier et au concept précision/justesse.
 - **Après-midi** : `equipe-et-roles`, puis créer le dépôt, le publier,
@@ -76,6 +160,10 @@ décisions priment sur tout ce qui suit dans ce fichier.
 ### Hypothèses à confirmer avec Adrien
 
 - L'encadrant compose les équipes à partir des binômes du matin.
+- Un tronçon de profilé 20-20, des vis M5 × 8, rondelles et écrous
+  marteau M5 (rainure de 6 mm) sont fournis au poste de découpe ; largeur
+  de rainure des profilés de la 3018 à mesurer, et longueur de vis à
+  valider sur un profilé réel.
 - Le matériau de découpe laser est fourni ; durée d'impression de
   l'équerre estimée à 20 à 25 min.
 
@@ -83,6 +171,9 @@ décisions priment sur tout ce qui suit dans ce fichier.
 
 - Si `make serve` échoue (« command not found: jekyll ») :
   `bundle config set --local path vendor/bundle` puis `bundle install`.
+- Si `bundle install` ne peut pas écrire `Gemfile.lock` (fichier appartenant
+  à root, reste d'un `sudo`) : le déplacer, il est ignoré par Git et
+  régénéré (2026-12-13).
 
 ## Objectif
 
