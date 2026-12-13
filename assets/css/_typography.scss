@@ -133,3 +133,14 @@ html {
     height: auto;
   }
 }
+
+// Listes de cases à cocher (« - [ ] » en Markdown) : kramdown colle la case
+// au texte, sans espace. On écarte la case pour que le texte reste lisible.
+.content ul li.task-list-item {
+  list-style: none;
+}
+
+.task-list-item-checkbox {
+  margin-right: 0.6em;
+  vertical-align: middle;
+}
