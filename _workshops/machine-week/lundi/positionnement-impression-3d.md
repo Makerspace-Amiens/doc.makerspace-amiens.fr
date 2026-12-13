@@ -90,7 +90,7 @@ Procédure détaillée : [Impression 3D avec OrcaSlicer](/docs/tutorials/product
 | Ø d'un trou de l'aile | 4,5 | | |
 
 Comparez les deux trous : ont-ils le même diamètre ? Si ce n'est pas le cas, l'orientation choisie à l'étape 2 l'explique sans doute. Gardez le tableau et une photo de l'équerre : ils rejoindront le dépôt de votre équipe cet après-midi."
-  image="/workshops/machine-week/jours/mardi/pied-a-coulisse.jpg" %}
+  image="/workshops/machine-week/mardi/mettre-en-service/pied-a-coulisse.jpg" %}
 
 ## Critères de validation
 
