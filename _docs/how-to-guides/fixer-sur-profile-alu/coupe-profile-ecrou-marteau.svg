@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="Inter, Arial, sans-serif">
+  <rect width="640" height="400" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#52525b"/>
+    </marker>
+  </defs>
+
+  <!-- Coupe schématique d'un profilé 20-20 à rainure de 6 mm, échelle 10 px/mm, profilé de (170,130) à (370,330) -->
+  <!-- Profilé : contour extérieur avec la rainure du haut (ouverture 6 mm, centrée) -->
+  <path d="M170,130 L240,130 L240,148 L210,160 L210,190 L330,190 L330,160 L300,148 L300,130 L370,130 L370,330 L170,330 Z" fill="#e4e4e7" stroke="#18181b" stroke-width="2"/>
+  <!-- Âme centrale -->
+  <rect x="250" y="210" width="40" height="40" fill="#d4d4d8" stroke="#71717a" stroke-width="1"/>
+  <circle cx="270" cy="230" r="8" fill="#ffffff" stroke="#71717a" stroke-width="1"/>
+
+  <!-- Écrou marteau, tourné d'un quart de tour et plaqué sous les ailes -->
+  <path d="M222,152 L318,152 L318,166 L300,176 L240,176 L222,166 Z" fill="#a1a1aa" stroke="#18181b" stroke-width="1.5"/>
+
+  <!-- Pièce découpée au laser (épaisseur 3 mm) -->
+  <rect x="150" y="100" width="240" height="30" fill="#fde68a" stroke="#18181b" stroke-width="2"/>
+  <!-- Rondelle et tête de vis -->
+  <rect x="220" y="90" width="100" height="10" fill="#d4d4d8" stroke="#18181b" stroke-width="1.5"/>
+  <rect x="228" y="50" width="84" height="40" rx="4" fill="#a1a1aa" stroke="#18181b" stroke-width="1.5"/>
+  <!-- Corps de vis M5 -->
+  <rect x="245" y="100" width="50" height="78" fill="#71717a" stroke="#18181b" stroke-width="1.5"/>
+  <g stroke="#18181b" stroke-width="0.8">
+    <line x1="245" y1="140" x2="295" y2="146"/><line x1="245" y1="150" x2="295" y2="156"/>
+    <line x1="245" y1="160" x2="295" y2="166"/><line x1="245" y1="170" x2="295" y2="176"/>
+  </g>
+
+  <!-- Axe de la rainure -->
+  <line x1="270" y1="36" x2="270" y2="345" stroke="#ef2e31" stroke-width="1" stroke-dasharray="8 3 2 3"/>
+
+  <!-- Cotes -->
+  <g stroke="#52525b" stroke-width="1" fill="none">
+    <line x1="170" y1="332" x2="170" y2="372"/>
+    <line x1="370" y1="332" x2="370" y2="372"/>
+    <line x1="170" y1="365" x2="370" y2="365" marker-start="url(#a)" marker-end="url(#a)"/>
+    <line x1="170" y1="352" x2="270" y2="352" marker-start="url(#a)" marker-end="url(#a)"/>
+    <line x1="240" y1="128" x2="240" y2="20"/>
+    <line x1="300" y1="128" x2="300" y2="20"/>
+    <line x1="210" y1="28" x2="240" y2="28" marker-end="url(#a)"/>
+    <line x1="330" y1="28" x2="300" y2="28" marker-end="url(#a)"/>
+  </g>
+  <g font-size="14" fill="#18181b" text-anchor="middle">
+    <text x="320" y="390">20</text>
+    <text x="220" y="347">10</text>
+    <text x="270" y="18">rainure 6</text>
+  </g>
+
+  <!-- Repères -->
+  <g font-size="14" fill="#18181b">
+    <line x1="392" y1="115" x2="430" y2="115" stroke="#52525b"/>
+    <text x="436" y="120">pièce découpée, trou Ø 5,5</text>
+    <line x1="320" y1="95" x2="430" y2="80" stroke="#52525b"/>
+    <text x="436" y="85">vis M5 et rondelle</text>
+    <line x1="318" y1="164" x2="430" y2="164" stroke="#52525b"/>
+    <text x="436" y="169">écrou marteau M5</text>
+    <text x="436" y="187" font-size="12" fill="#52525b">pivote d'un quart de tour au serrage</text>
+    <line x1="296" y1="178" x2="430" y2="215" stroke="#52525b"/>
+    <text x="436" y="220">bout de vis : jamais en appui</text>
+    <text x="436" y="238">au fond de la rainure</text>
+    <line x1="370" y1="290" x2="430" y2="290" stroke="#52525b"/>
+    <text x="436" y="295">profilé 20-20</text>
+  </g>
+  <text x="16" y="120" font-size="12" fill="#ef2e31">axe de la rainure</text>
+  <text x="16" y="136" font-size="12" fill="#ef2e31">à 10 mm du bord</text>
+</svg>
