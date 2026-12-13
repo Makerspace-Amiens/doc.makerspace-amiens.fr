@@ -61,7 +61,7 @@ La semaine se déroule en deux temps.
 
 ## Programme de la semaine
 
-Chaque jour a sa propre page, avec les créneaux, la répartition des tâches proposée et la liste de ce qui doit être fini avant de partir. Le résumé ci-dessous donne la logique d'ensemble.
+Chaque jour s'ouvre sur un deck projeté en début de séance, puis se déroule en étapes numérotées, à valider dans l'ordre, sur la [page de l'atelier](/workshops/machine-week/) ; jeudi et vendredi, deux matinées de 3 h, partagent une même section. Le résumé ci-dessous donne la logique d'ensemble.
 
 ```mermaid!
 flowchart LR
@@ -75,7 +75,7 @@ flowchart LR
 
 ### Lundi : faire le point
 
-Le matin, en binôme, deux exercices de positionnement font le point sur la CAO, l'impression 3D et la découpe laser, utilisées toute la semaine : une équerre à nervure à modéliser, imprimer et contrôler, puis un assemblage découpé au laser et ajusté au kerf.
+Le matin, en binôme, deux exercices de positionnement font le point sur la CAO, l'impression 3D et la découpe laser, utilisées toute la semaine : une équerre à nervure à modéliser, imprimer et contrôler, puis une équerre découpée au laser, ajustée au kerf et fixée sur un profilé aluminium comme ceux du châssis de la fraiseuse.
 
 L'après-midi, les binômes forment les équipes ; chaque équipe se répartit les rôles, crée son dépôt GitHub, puis fait l'**audit de sa machine**, chacun sa partie : de quoi est-elle faite, quelle carte la commande, quel logiciel tourne dessus, dans quel état est-elle, quels sont ses réglages ? Cet audit devient la première page de sa documentation.
 
@@ -91,7 +91,7 @@ L'après-midi, l'équipe **fraise une pièce en mousse**. La pièce est dessiné
 
 Le soir, la pièce en mousse est fraisée : c'est l'étape qui valide la maîtrise de la machine.
 
-Voir [la page du mardi](/workshops/machine-week/jours/mardi/).
+Voir [les slides du mardi](/workshops/machine-week/slides/mardi/).
 
 {% include message.html title="Le fraisage mousse est obligatoire" message="Aucune équipe ne passe à la suite sans avoir fraisé sa pièce en mousse. C'est la preuve que la machine est maîtrisée : réglages, origine sur la pièce, passage du dessin au G-code." status="is-warning" icon="fas fa-exclamation-triangle" %}
 
@@ -105,7 +105,7 @@ Le soir, le besoin est défini, l'outil est en fabrication et le programme a pro
 
 C'est la journée la plus chargée de la semaine : les deux suivantes ne durent qu'une matinée.
 
-Voir [la page du mercredi](/workshops/machine-week/jours/mercredi/).
+Voir [les slides du mercredi](/workshops/machine-week/slides/mercredi/).
 
 ### Jeudi matin : faire fonctionner
 
@@ -113,13 +113,11 @@ Trois heures pour monter l'outil sur la machine, avec son électronique si besoi
 
 À midi, la tâche doit avoir été exécutée au moins une fois de bout en bout.
 
-Voir [la page du jeudi](/workshops/machine-week/jours/jeudi/).
+Voir [les slides du jeudi et du vendredi](/workshops/machine-week/slides/jeudi-vendredi/).
 
 ### Vendredi matin : démontrer et transmettre
 
 Trois heures : chaque équipe présente son travail lors d'une **démonstration publique** (une courte présentation orale, puis la tâche exécutée en conditions réelles), puis termine sa documentation et rend son travail.
-
-Voir [la page du vendredi](/workshops/machine-week/jours/vendredi/).
 
 ## Les sujets
 

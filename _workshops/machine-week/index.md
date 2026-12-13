@@ -12,6 +12,8 @@ project_tags:
   - G-code
 description: "Une semaine pour prendre en main une fraiseuse CNC, fraiser une pièce, puis la détourner vers une autre application."
 subtitle: Maîtriser une machine, puis la détourner
+start_url: /workshops/machine-week/slides/lundi/
+hide_tutorials: true
 
 special_sections:
   - label: L'atelier
@@ -23,6 +25,7 @@ special_sections:
       - /workshops/machine-week/evaluation/
   - label: "Lundi : faire le point"
     icon: fas fa-calendar-day
+    numbered: true
     desc: "Positionnement en CAO, impression 3D et découpe laser le matin ; équipes, dépôt et audit de la machine l'après-midi."
     items:
       - /workshops/machine-week/slides/lundi/
@@ -36,15 +39,79 @@ special_sections:
       - /workshops/methodologie-de-projet/tutorials/git-github-desktop-vscode/
       - /workshops/methodologie-de-projet/tutorials/journal-de-bord/
       - /workshops/machine-week/lundi/auditer-la-machine/
-  - label: La suite de la semaine
-    icon: fas fa-calendar-alt
-    desc: "Les feuilles de route de mardi à vendredi, en cours de découpage en slides et activités comme lundi."
+  - label: "Mardi : maîtriser"
+    icon: fas fa-calendar-day
+    numbered: true
+    desc: "Mise en service, porte-feutre et premier G-code le matin ; de la CAO au fraisage d'une pièce en mousse l'après-midi. Les étapes 11 à 13, puis 15 et 16, se mènent en parallèle."
     items:
-      - /workshops/machine-week/jours/mardi/
-      - /workshops/machine-week/jours/mercredi/
-      - /workshops/machine-week/jours/jeudi/
-      - /workshops/machine-week/jours/vendredi/
+      - /workshops/machine-week/slides/mardi/
+      - /workshops/machine-week/mardi/mettre-en-service/
+      - /workshops/machine-week/mardi/porte-feutre/
+      - /workshops/machine-week/mardi/premier-g-code/
+      - /workshops/machine-week/mardi/zero-piece-et-trace/
+      - /workshops/machine-week/mardi/dessiner-piece-mousse/
+      - /workshops/machine-week/mardi/preparer-g-code-kiri/
+      - /workshops/machine-week/mardi/fraiser-piece-mousse/
+  - label: "Mercredi : concevoir et fabriquer"
+    icon: fas fa-calendar-day
+    numbered: true
+    desc: "Choix du sujet, cahier des charges et croquis le matin ; l'outil, sa commande et le programme Python l'après-midi, en parallèle (étapes 21 à 23)."
+    items:
+      - /workshops/machine-week/slides/mercredi/
+      - /workshops/machine-week/mercredi/choisir-son-sujet/
+      - /workshops/machine-week/mercredi/cahier-des-charges/
+      - /workshops/machine-week/mercredi/esquisser-outil/
+      - /workshops/machine-week/mercredi/fabriquer-outil/
+      - /workshops/machine-week/mercredi/commander-outil/
+      - /workshops/machine-week/mercredi/programme-python/
+      - /workshops/machine-week/mercredi/essayer-au-feutre/
+  - label: "Jeudi et vendredi matin : faire fonctionner, démontrer"
+    icon: fas fa-calendar-day
+    numbered: true
+    desc: "Deux matinées de 3 h. Jeudi : monter l'outil, l'essayer étape par étape, préparer la démonstration. Vendredi : la démonstration publique, puis la fin du dépôt."
+    items:
+      - /workshops/machine-week/slides/jeudi-vendredi/
+      - /workshops/machine-week/jeudi-vendredi/monter-outil/
+      - /workshops/machine-week/jeudi-vendredi/essais-progressifs/
+      - /workshops/machine-week/jeudi-vendredi/preparer-demonstration/
+      - /workshops/machine-week/jeudi-vendredi/demonstration/
+      - /workshops/machine-week/jeudi-vendredi/finir-depot-et-ranger/
 
+# Durée de chaque étape dans cet atelier, en minutes (lecture et réalisation).
+# Prime sur le time: des pages, partagées avec d'autres ateliers.
+durations:
+  /workshops/machine-week/lundi/positionnement-impression-3d/: 60
+  /workshops/machine-week/lundi/positionnement-decoupe-laser/: 60
+  /workshops/machine-week/lundi/equipe-et-roles/: 30
+  /workshops/methodologie-de-projet/tutorials/creer-repo-template/: 30
+  /workshops/methodologie-de-projet/tutorials/publier-son-site/: 20
+  /workshops/methodologie-de-projet/tutorials/syntaxe-markdown/: 20
+  /docs/tutorials/software/vscode-platformio/installation-vscode/: 20
+  /workshops/methodologie-de-projet/tutorials/git-github-desktop-vscode/: 20
+  /workshops/methodologie-de-projet/tutorials/journal-de-bord/: 20
+  /workshops/machine-week/lundi/auditer-la-machine/: 120
+  /workshops/machine-week/mardi/mettre-en-service/: 90
+  /workshops/machine-week/mardi/porte-feutre/: 90
+  /workshops/machine-week/mardi/premier-g-code/: 60
+  /workshops/machine-week/mardi/zero-piece-et-trace/: 45
+  /workshops/machine-week/mardi/dessiner-piece-mousse/: 45
+  /workshops/machine-week/mardi/preparer-g-code-kiri/: 60
+  /workshops/machine-week/mardi/fraiser-piece-mousse/: 90
+  /workshops/machine-week/mercredi/choisir-son-sujet/: 30
+  /workshops/machine-week/mercredi/cahier-des-charges/: 60
+  /workshops/machine-week/mercredi/esquisser-outil/: 60
+  /workshops/machine-week/mercredi/fabriquer-outil/: 150
+  /workshops/machine-week/mercredi/commander-outil/: 90
+  /workshops/machine-week/mercredi/programme-python/: 150
+  /workshops/machine-week/mercredi/essayer-au-feutre/: 30
+  /workshops/machine-week/jeudi-vendredi/monter-outil/: 45
+  /workshops/machine-week/jeudi-vendredi/essais-progressifs/: 90
+  /workshops/machine-week/jeudi-vendredi/preparer-demonstration/: 45
+  /workshops/machine-week/jeudi-vendredi/demonstration/: 90
+  /workshops/machine-week/jeudi-vendredi/finir-depot-et-ranger/: 90
+
+# Toutes les étapes de la semaine, dans l'ordre : sert à la barre de progression
+# et au précédent / suivant dans les pages. Affichées par jour dans special_sections.
 tutorials:
   - /workshops/machine-week/lundi/positionnement-impression-3d/
   - /workshops/machine-week/lundi/positionnement-decoupe-laser/
@@ -56,6 +123,34 @@ tutorials:
   - /workshops/methodologie-de-projet/tutorials/git-github-desktop-vscode/
   - /workshops/methodologie-de-projet/tutorials/journal-de-bord/
   - /workshops/machine-week/lundi/auditer-la-machine/
+  - /workshops/machine-week/mardi/mettre-en-service/
+  - /workshops/machine-week/mardi/porte-feutre/
+  - /workshops/machine-week/mardi/premier-g-code/
+  - /workshops/machine-week/mardi/zero-piece-et-trace/
+  - /workshops/machine-week/mardi/dessiner-piece-mousse/
+  - /workshops/machine-week/mardi/preparer-g-code-kiri/
+  - /workshops/machine-week/mardi/fraiser-piece-mousse/
+  - /workshops/machine-week/mercredi/choisir-son-sujet/
+  - /workshops/machine-week/mercredi/cahier-des-charges/
+  - /workshops/machine-week/mercredi/esquisser-outil/
+  - /workshops/machine-week/mercredi/fabriquer-outil/
+  - /workshops/machine-week/mercredi/commander-outil/
+  - /workshops/machine-week/mercredi/programme-python/
+  - /workshops/machine-week/mercredi/essayer-au-feutre/
+  - /workshops/machine-week/jeudi-vendredi/monter-outil/
+  - /workshops/machine-week/jeudi-vendredi/essais-progressifs/
+  - /workshops/machine-week/jeudi-vendredi/preparer-demonstration/
+  - /workshops/machine-week/jeudi-vendredi/demonstration/
+  - /workshops/machine-week/jeudi-vendredi/finir-depot-et-ranger/
+
+# Guides pratiques utiles pendant la semaine (fixer l'outil, l'assembler, l'imprimer, travailler à plusieurs dans le dépôt)
+how_to_guides:
+  - /docs/how-to-guides/fixer-sur-profile-alu/
+  - /docs/how-to-guides/fasteners-guide/
+  - /docs/how-to-guides/3d-printing-insert/
+  - /docs/how-to-guides/3d-printing-design-rules/
+  - /docs/how-to-guides/3d-printing-troubleshooting/
+  - /docs/how-to-guides/pull-requests-et-conflits-git/
 
 ressources:
   - /docs/references/machines/vevor-3018/

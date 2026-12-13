@@ -29,7 +29,7 @@ Chaque équipe choisit son sujet le mercredi matin, avec l'encadrant. Cinq équi
 ## Points communs à tous les sujets
 
 - **La fixation de l'outil sur l'axe Z** reprend le principe du porte-feutre du mardi.
-- **Un seul actionneur au plus**, branché sur la **sortie actionneur** préparée par l'encadrant : 12 V, mise en marche par `M3 S1000` et arrêt par `M5`. Rien ne se branche directement sur la carte de commande (voir [la page du mercredi](/workshops/machine-week/jours/mercredi/#prévoir-la-commande-de-loutil)).
+- **Un seul actionneur au plus**, branché sur la **sortie actionneur** préparée par l'encadrant : 12 V, mise en marche par `M3 S1000` et arrêt par `M5`. Rien ne se branche directement sur la carte de commande (voir [préparer la commande de l'outil](/workshops/machine-week/mercredi/commander-outil/)).
 - **Le programme Python** écrit un en-tête, répète une même séquence de G-code pour chaque point, puis écrit une fin. Le G-code produit est vérifié dans [NC Viewer](https://ncviewer.com/), puis essayé au feutre avant le premier passage avec l'outil.
 - **Le critère de réussite** est fixé dans le cahier des charges du mercredi et mesuré pendant la démonstration du vendredi.
 - **Les limites de la machine** s'appliquent : 40 mm de course en Z, 30 × 18 cm de surface, aucune fin de course.
