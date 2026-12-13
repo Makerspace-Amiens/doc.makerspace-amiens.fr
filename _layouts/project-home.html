@@ -55,7 +55,14 @@
 {%- endfor -%}
 
 {%- assign total_time = 0 -%}
-{%- for t in tutos -%}{%- if t.time -%}{%- assign total_time = total_time | plus: t.time -%}{%- endif -%}{%- endfor -%}
+{%- assign total_min = 0 -%}
+{%- for t in tutos -%}
+  {%- assign _min = page.durations[t.url] -%}
+  {%- if _min -%}{%- assign total_min = total_min | plus: _min -%}
+  {%- elsif t.time -%}{%- assign total_time = total_time | plus: t.time -%}{%- endif -%}
+{%- endfor -%}
+{%- comment %} durations: (minutes) présent : le total s'affiche en heures et minutes {% endcomment -%}
+{%- if page.durations -%}{%- assign total_min = total_time | times: 60 | plus: total_min -%}{%- endif -%}
 
 {%- assign _lang = page.lang | default: site.lang | default: 'fr' -%}
 {%- assign _i18n = site.data.i18n[_lang] | default: site.data.i18n.fr -%}
@@ -87,15 +94,17 @@
             <h1 class="ph-hero-title">{{ page.title }}</h1>
             <p class="ph-hero-desc">{{ page.description }}</p>
             <div class="ph-hero-stats">
-              {% if tutos.size > 0 %}<span class="ph-stat"><i class="fas fa-list-ol"></i> {{ tutos.size }} {{ _i18n.tutorials_count }}</span>{% endif %}
-              {% if total_time > 0 %}<span class="ph-stat"><i class="fas fa-clock"></i> ~{{ total_time }}h</span>{% endif %}
+              {% if tutos.size > 0 %}<span class="ph-stat"><i class="fas fa-list-ol"></i> {{ tutos.size }} {% if page.hide_tutorials %}{{ _i18n.steps_count }}{% else %}{{ _i18n.tutorials_count }}{% endif %}</span>{% endif %}
+              {% if page.durations %}<span class="ph-stat"><i class="fas fa-clock"></i> ~{% include duration.html minutes=total_min %}</span>{% elsif total_time > 0 %}<span class="ph-stat"><i class="fas fa-clock"></i> ~{{ total_time }}h</span>{% endif %}
               {% if hardware.size > 0 %}<span class="ph-stat"><i class="fas fa-microchip"></i> {{ hardware.size }} {{ _i18n.components_count }}</span>{% endif %}
               {% if software.size > 0 or ressources.size > 0 %}
               <span class="ph-stat"><i class="fas fa-code"></i> {{ software.size | plus: ressources.size }} {{ _i18n.resources_count }}</span>
               {% endif %}
             </div>
-            {% if tutos.size > 0 %}
-            <a href="{{ tutos.first.url | relative_url }}?project={{ page.project_slug }}" class="button is-primary home-btn-primary mt-4" style="display:inline-flex;align-items:center;gap:.5rem;">
+            {%- comment %} start_url: (optionnel) cible du bouton Commencer, ex. les slides du premier jour {% endcomment -%}
+            {% if page.start_url or tutos.size > 0 %}
+            {% assign _start_url = page.start_url | default: tutos.first.url %}
+            <a href="{{ _start_url | relative_url }}?project={{ page.project_slug }}" class="button is-primary home-btn-primary mt-4" style="display:inline-flex;align-items:center;gap:.5rem;">
               {{ _i18n.start }} <i class="fas fa-arrow-right"></i>
             </a>
             {% endif %}
@@ -121,10 +130,11 @@
     {% endif %}
 
     <!-- ══ SECTIONS SPÉCIFIQUES DU HAUT (special_sections:) ═══════════════ -->
+    {% assign _step_n = 0 %}
     {% for sec in page.special_sections %}
     {%- comment %} large: true : grandes cartes à image (comme specials:) au lieu des cartes courtes {% endcomment -%}
     {% if sec.large %}{% assign _compact = false %}{% else %}{% assign _compact = true %}{% endif %}
-    {% include ph-special-section.html label=sec.label icon=sec.icon desc=sec.desc urls=sec.items compact=_compact %}
+    {% include ph-special-section.html label=sec.label icon=sec.icon desc=sec.desc urls=sec.items compact=_compact numbered=sec.numbered %}
     {% endfor %}
 
     <!-- ══ PRÉREQUIS ════════════════════════════════════════════════════════ -->
@@ -185,7 +195,10 @@
     {% endif %}
 
     <!-- ══ TUTORIELS ════════════════════════════════════════════════════════ -->
-    {% if tutos.size > 0 %}
+    {%- comment %} hide_tutorials: true : la liste tutorials: ne sert qu'à la navigation
+      entre pages (barre de progression, précédent/suivant), les étapes étant déjà
+      affichées dans les special_sections numérotées (ex. une section par jour) {% endcomment -%}
+    {% if tutos.size > 0 and page.hide_tutorials != true %}
     <section class="ph-section">
       <div class="container">
         <div class="ph-section-header">

@@ -103,9 +103,10 @@
     </div>
 
     <div class="pt-step-meta">
-      {% if current_tuto.time %}
+      {% assign _min = current_project.durations[current_tuto.url] %}
+      {% if _min or current_tuto.time %}
         <span class="pt-step-time">
-          <i class="fas fa-clock"></i> {{ current_tuto.time }}h
+          <i class="fas fa-clock"></i> {% if _min %}{% include duration.html minutes=_min %}{% else %}{{ current_tuto.time }}h{% endif %}
         </span>
       {% endif %}
       {% if current_tuto.difficulty %}
@@ -158,9 +159,10 @@
         </div>
 
         <div class="pt-step-meta">
-          {% if tuto.time %}
+          {% assign _min = current_project.durations[tuto.url] %}
+          {% if _min or tuto.time %}
             <span class="pt-step-time">
-              <i class="fas fa-clock"></i> {{ tuto.time }}h
+              <i class="fas fa-clock"></i> {% if _min %}{% include duration.html minutes=_min %}{% else %}{{ tuto.time }}h{% endif %}
             </span>
           {% endif %}
           {% if tuto.difficulty %}

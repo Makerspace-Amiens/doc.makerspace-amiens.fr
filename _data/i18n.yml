@@ -5,6 +5,7 @@
 fr:
   all_workshops: Toutes les thématiques
   tutorials_count: tutoriels
+  steps_count: étapes
   components_count: composants
   resources_count: ressources
   start: Commencer
@@ -208,6 +209,7 @@ fr:
 en:
   all_workshops: All workshops
   tutorials_count: tutorials
+  steps_count: steps
   components_count: components
   resources_count: resources
   start: Start

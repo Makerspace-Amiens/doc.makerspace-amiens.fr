@@ -1,0 +1,8 @@
+{%- comment %}
+  duration.html : affiche une durée en minutes (« 20 min », « 1 h », « 1 h 20 »).
+  Paramètre : minutes (entier).
+{% endcomment -%}
+{%- assign _dm = include.minutes | plus: 0 -%}
+{%- assign _dh = _dm | divided_by: 60 -%}
+{%- assign _dr = _dm | modulo: 60 -%}
+{%- if _dh == 0 -%}{{ _dr }} min{%- elsif _dr == 0 -%}{{ _dh }} h{%- else -%}{{ _dh }} h {% if _dr < 10 %}0{% endif %}{{ _dr }}{%- endif -%}

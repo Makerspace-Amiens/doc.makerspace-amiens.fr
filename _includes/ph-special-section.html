@@ -24,7 +24,36 @@
             {% endif %}
           </div>
         </div>
-        {% if include.compact %}
+        {%- comment %} numbered: true : liste d'étapes numérotées (comme la liste Tutoriels).
+          Un deck (layout: slides) s'affiche en tête avec une icône, sans numéro. {% endcomment -%}
+        {% if include.numbered %}
+        {%- comment %} _step_n est initialisé une fois dans project-home.html : la numérotation
+          continue d'une section numérotée à la suivante (lundi 1 à 10, mardi 11...),
+          comme la barre de progression des pages. {% endcomment -%}
+        <div class="ph-tuto-list">
+          {% for doc in _cards %}
+          <a href="{{ doc.url | relative_url }}?project={{ page.project_slug }}" class="ph-tuto-item">
+            {% if doc.layout == 'slides' %}
+            <span class="ph-tuto-num"><i class="fas fa-chalkboard-teacher"></i></span>
+            {% else %}
+            {% assign _step_n = _step_n | plus: 1 %}
+            <span class="ph-tuto-num">{{ _step_n }}</span>
+            {% endif %}
+            <div class="ph-tuto-body">
+              <span class="ph-tuto-title">{{ doc.title }}</span>
+              {% if doc.subtitle %}<span class="ph-tuto-sub">{{ doc.subtitle }}</span>{% endif %}
+            </div>
+            <div class="ph-tuto-meta">
+              {%- comment %} durations: (minutes, dans l'index de l'atelier) prime sur le time: (heures) de la page, partagée avec d'autres ateliers {% endcomment -%}
+              {% assign _min = page.durations[doc.url] %}
+              {% if _min %}<span class="ph-tuto-time"><i class="fas fa-clock"></i> {% include duration.html minutes=_min %}</span>
+              {% elsif doc.time %}<span class="ph-tuto-time"><i class="fas fa-clock"></i> {{ doc.time }}h</span>{% endif %}
+            </div>
+            <i class="fas fa-chevron-right ph-tuto-arrow"></i>
+          </a>
+          {% endfor %}
+        </div>
+        {% elsif include.compact %}
         <div class="ph-resource-grid">
           {% for doc in _cards %}
           {% assign _sub = doc.subtitle | default: doc.description %}
