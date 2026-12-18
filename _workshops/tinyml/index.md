@@ -46,7 +46,7 @@ tutorials:
   - /workshops/tinyml/tutorials/deploiement/
   - /workshops/tinyml/tutorials/testset/
   - /workshops/tinyml/tutorials/matrice/
-  - /workshops/tinyml/tutorials/facial
+  - /workshops/tinyml/tutorials/facial/
 
 how_to_guides:
   - /workshops/tinyml/how-to-guides/mesurer-memoire-temps-inference/
