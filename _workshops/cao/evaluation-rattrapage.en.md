@@ -14,7 +14,6 @@ subtitle: The parts to model in OnShape for the resit
 description: The four parts (plus a bonus one) to reproduce in OnShape from their drawings for the resit assessment, and what it covers.
 author: Adrien Bracq
 
-disabled: true          # page and card greyed out; remove the line to reopen
 ---
 
 ## Preparing your project
