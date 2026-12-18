@@ -1,9 +1,7 @@
 ---
-# RÉDACTION : un tutoriel fait réaliser quelque chose, pas à pas, du début à la fin.
-# Chaque étape utilise l'include step-tuto.html (jamais de titres numérotés à la main).
 layout: documentation
 hide_hero: false
-image: "Démonstration de reconnaissance faciale joyeuse.png"   
+image: "faciale.png"   
 component_toc: true
 doc_header: true
 
