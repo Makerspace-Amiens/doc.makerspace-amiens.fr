@@ -6,7 +6,7 @@ component_toc: true
 doc_header: true
 
 title: Reconnaissance des expressions faciales sur ESP32-S3 avec TinyML
-description: ""Développer un modèle CNN pour la reconnaissance de sept expressions faciales à partir du jeu de données FER2013, l'optimiser par quantification INT8, le déployer sur un ESP32-S3 équipé d'une caméra et réaliser des prédictions en temps réel à travers une interface web embarquée"
+description: "Développer un modèle CNN pour la reconnaissance de sept expressions faciales à partir du jeu de données FER2013, l'optimiser par quantification INT8, le déployer sur un ESP32-S3 équipé d'une caméra et réaliser des prédictions en temps réel à travers une interface web embarquée"
 author: Lina Abousalama     
 ---
 
